@@ -7,6 +7,9 @@
     { "name": "Bazooka Bomber Access", "requires": "{YamlDisabled(boss_souls)} OR |Bazooka Bomber Soul|" },
     { "name": "Great Bomber Access", "requires": "{YamlDisabled(boss_souls)} OR |Great Bomber Soul|" },
     
+    { "name": "Hammer Bomber Stage", "requires": "|Primeval Era Access| AND |Hammer Bomber Access| AND |Decent Firepower|" },
+    { "name": "Jet Bomber Stage", "requires": "|Edo Era Access| AND |Jet Bomber Access| AND |Decent Firepower|" },
+
     { "name": "Dogun Access", "requires": "{YamlDisabled(boss_souls)} OR |Dogun Soul|" },
     { "name": "Machinder Access", "requires": "{YamlDisabled(boss_souls)} OR |Machinder Soul|" },
     { "name": "Rocketeer Joe Access", "requires": "{YamlDisabled(boss_souls)} OR |Rocketeer Joe Soul|" },
@@ -25,6 +28,7 @@
     { "name": "Can Throw", "requires": "{YamlDisabled(power_ups)} OR |Power Glove|" },
 
     { "name": "Bonus Access", "requires": "{YamlDisabled(player_two)} OR |Player 2|", "category": ["Bonus Stages"] },
+    { "name": "Either Bonus Access", "requires": "|Bonus Access| AND (|Can Push| OR |Can Throw|)", "category": ["Bonus Stages"] },
     { "name": "Push Bonus Access", "requires": "|Bonus Access| AND |Can Push|", "category": ["Bonus Stages"] },
     { "name": "Throw Bonus Access", "requires": "|Bonus Access| AND |Can Throw|", "category": ["Bonus Stages"] }
   ]
