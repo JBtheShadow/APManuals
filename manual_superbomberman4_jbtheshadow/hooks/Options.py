@@ -43,14 +43,18 @@ class BossSouls(Toggle):
     as well as the entirety of world 5."""
     display_name = "Boss Souls"
 
-class BonusStages(Toggle):
-    """Includes locations for entering bonus stages. There are two ways of reaching them:
-    - Some bonus stage entrances are always visible, typically enclosed in hard blocks and require the power glove to throw a bomber in
-    - Some bonus stage entrances are hidden under hard blocks and require two bombers to push against it at the same time
+class BonusStages(Choice):
+    """Includes locations for entering bonus stages.
+    - [no]: No bonus stages are included.
+    - [visible]: Bonus stages are included but logic only accounts for the ones visible on the stage, requiring a second player and aa power glove to access.
+    - [hidden]: Bonus stages are included and logic will account for both visible and hidden stages (requiring two players pushing against the same hard block).
       - It's worth pointing out some of these can sit right next to the stage exit, making them inaccessible if you kill all enemies
     
     Both types logically require a second player as well as the appropriate power up."""
     display_name = "Include Bonus Stages"
+    option_no = 0
+    option_visible = 1
+    option_hidden = 2
 
 class ShufflePlayerTwo(Toggle):
     """Shuffles a Player 2 item into the multiworld, making bonus stages or extra item panels to logically require it."""

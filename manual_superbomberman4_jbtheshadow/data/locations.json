@@ -26,7 +26,7 @@
     { "name": "Clear Stage 3-3", "category": ["Story Mode", "Stage Clear", "Stage 3-3", "World 3 - Modern Era"], "region": "Modern Era" },
     { "name": "Clear Stage 3-4", "category": ["Story Mode", "Stage Clear", "Stage 3-4", "World 3 - Modern Era"], "region": "Modern Era" },
     { "name": "Clear Stage 3-5", "category": ["Story Mode", "Stage Clear", "Stage 3-5", "World 3 - Modern Era"], "region": "Modern Era" },
-    { "name": "Clear Stage 3-6", "category": ["Story Mode", "Stage Clear", "Stage 3-6", "World 3 - Modern Era"], "region": "Modern Era" },
+    { "name": "Clear Stage 3-6", "category": ["Story Mode", "Stage Clear", "Stage 3-6", "World 3 - Modern Era"], "region": "Modern Era", "requires": "|Can Punch or Throw|", "_reason": "Pettan could block the path with power ups" },
     { "name": "Clear Stage 3-7: Lady Bomber", "category": ["Story Mode", "Stage Clear", "Stage 3-7", "World 3 - Modern Era"], "region": "Modern Era", "requires": "|Lady Bomber Access| AND |Decent Firepower|" },
     { "name": "Clear Stage 3-8: Rocketeer Joe", "category": ["Story Mode", "Stage Clear", "Stage 3-8", "World 3 - Modern Era"], "region": "Modern Era", "requires": "|Rocketeer Joe Access| AND |Decent Firepower|" },
     
@@ -48,55 +48,141 @@
 
     {
       "name": "Visit Bonus Stage A (\"Eggs\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 1-3", "Stage 2-2", "Stage 3-1", "Stage 3-4", "World 1 - Primeval Era", "World 2 - Edo Era", "World 3 - Modern Era"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 1-3 Hidden Bonus Stage",
+        "Stage 2-2 Hidden Bonus Stage",
+        "Stage 3-1 Hidden Bonus Stage",
+        "Stage 3-4 Visible Bonus Stage",
+        "World 1 - Primeval Era",
+        "World 2 - Edo Era",
+        "World 3 - Modern Era"
+      ],
       "region": "Game",
-      "requires": "(|Primeval Era Access| AND |Push Bonus Access|) OR (|Edo Era Access| AND |Push Bonus Access|) OR (|Modern Era Access| AND |Either Bonus Access|)"
+      "requires": "(|Primeval Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Edo Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Modern Era Access| AND |Either Bonus Access|)"
     },
     {
       "name": "Visit Bonus Stage B (\"Slots\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 1-6", "Stage 2-1", "Stage 3-1", "Stage 4-1", "Stage 4-4", "World 1 - Primeval Era", "World 2 - Edo Era", "World 3 - Modern Era", "World 4 - Super Future"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 1-6 Visible Bonus Stage",
+        "Stage 2-1 Hidden Bonus Stage",
+        "Stage 3-1 Hidden Bonus Stage",
+        "Stage 4-1 Visible Bonus Stage",
+        "Stage 4-4 Visible Bonus Stage",
+        "World 1 - Primeval Era",
+        "World 2 - Edo Era",
+        "World 3 - Modern Era",
+        "World 4 - Super Future"
+      ],
       "region": "Game",
-      "requires": "(|Primeval Era Access| AND |Throw Bonus Access|) OR (|Edo Era Access| AND |Push Bonus Access|) OR (|Modern Era Access| AND |Push Bonus Access|) OR (|Super Future Access| AND |Throw Bonus Access|)"
+      "requires": "(|Primeval Era Access| AND |Throw Bonus Access|) OR (|Edo Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Modern Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Super Future Access| AND |Throw Bonus Access|)"
     },
     {
       "name": "Visit Bonus Stage C (\"Food Bricks\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 1-1", "Stage 3-1", "Stage 3-4", "Stage 4-1", "Stage 4-3", "World 1 - Primeval Era", "World 3 - Modern Era", "World 4 - Super Future"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 1-1 Hidden Bonus Stage",
+        "Stage 3-1 Hidden Bonus Stage",
+        "Stage 3-4 Hidden Bonus Stage",
+        "Stage 4-1 Visible Bonus Stage",
+        "Stage 4-3 Hidden Bonus Stage",
+        "World 1 - Primeval Era",
+        "World 3 - Modern Era",
+        "World 4 - Super Future"
+      ],
       "region": "Game",
-      "requires": "(|Primeval Era Access| AND |Push Bonus Access|) OR (|Modern Era Access| AND |Push Bonus Access|) OR (|Super Future Access| AND |Either Bonus Access|)"
+      "requires": "(|Primeval Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Modern Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Super Future Access| AND |Either Bonus Access|)"
     },
     {
       "name": "Visit Bonus Stage D (\"Warpzone\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 2-5", "Stage 2-6", "Stage 3-3", "Stage 4-4", "World 2 - Edo Era", "World 3 - Modern Era", "World 4 - Super Future"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 2-5 Visible Bonus Stage",
+        "Stage 2-6 Visible Bonus Stage",
+        "Stage 3-3 Hidden Bonus Stage",
+        "Stage 4-4 Hidden Bonus Stage",
+        "World 2 - Edo Era",
+        "World 3 - Modern Era",
+        "World 4 - Super Future"
+      ],
       "region": "Game",
-      "requires": "(|Edo Era Access| AND |Throw Bonus Access|) OR (|Modern Era Access| AND |Push Bonus Access|) OR (|Super Future Access| AND |Push Bonus Access|)"
+      "requires": "(|Edo Era Access| AND |Throw Bonus Access|) OR (|Modern Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Super Future Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)})"
     },
     {
       "name": "Visit Bonus Stage E (\"Vault\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 2-3", "Stage 2-5", "Stage 3-4", "World 2 - Edo Era", "World 3 - Modern Era"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 2-3 Hidden Bonus Stage",
+        "Stage 2-5 Visible Bonus Stage",
+        "Stage 3-4 Hidden Bonus Stage",
+        "World 2 - Edo Era",
+        "World 3 - Modern Era"
+      ],
       "region": "Game",
-      "requires": "(|Edo Era Access| AND |Either Bonus Access|) OR (|Modern Era Access| AND |Push Bonus Access|)"
+      "requires": "(|Edo Era Access| AND |Either Bonus Access|) OR (|Modern Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)})"
     },
     {
       "name": "Visit Bonus Stage F (\"Power Up Bricks\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 1-4", "Stage 2-3", "Stage 3-3", "Stage 4-2", "World 1 - Primeval Era", "World 2 - Edo Era", "World 3 - Modern Era", "World 4 - Super Future"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 1-4 Hidden Bonus Stage",
+        "Stage 2-3 Hidden Bonus Stage",
+        "Stage 3-3 Visible Bonus Stage",
+        "Stage 4-2 Hidden Bonus Stage",
+        "World 1 - Primeval Era",
+        "World 2 - Edo Era",
+        "World 3 - Modern Era",
+        "World 4 - Super Future"
+      ],
       "region": "Game",
-      "requires": "(|Primeval Era Access| AND |Push Bonus Access|) OR (|Edo Era Access| AND |Push Bonus Access|) OR (|Modern Era Access| AND |Throw Bonus Access|) OR (|Super Future Access| AND |Push Bonus Access|)"
+      "requires": "(|Primeval Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Edo Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Modern Era Access| AND |Throw Bonus Access|) OR (|Super Future Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)})"
     },
     {
       "name": "Visit Bonus Stage G (\"Vest Containment\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 3-3", "Stage 3-5", "Stage 3-6", "World 3 - Modern Era"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 3-3 Hidden Bonus Stage",
+        "Stage 3-5 Hidden Bonus Stage",
+        "Stage 3-6 Visible Bonus Stage",
+        "World 3 - Modern Era"
+      ],
       "region": "Game",
       "requires": "|Modern Era Access| AND |Either Bonus Access|"
     },
     {
       "name": "Visit Bonus Stage H (\"Geta Race\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 1-4", "Stage 3-2", "Stage 3-5", "Stage 3-6", "World 1 - Primeval Era", "World 3 - Modern Era"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 1-4 Hidden Bonus Stage",
+        "Stage 3-2 Hidden Bonus Stage",
+        "Stage 3-5 Hidden Bonus Stage",
+        "Stage 3-6 Visible Bonus Stage",
+        "World 1 - Primeval Era",
+        "World 3 - Modern Era"
+      ],
       "region": "Game",
-      "requires": "(|Primeval Era Access| AND |Push Bonus Access|) OR (|Modern Era Access| AND |Either Bonus Access|)"
+      "requires": "(|Primeval Era Access| AND |Push Bonus Access| AND {YamlCompare(bonus_stages = 2)}) OR (|Modern Era Access| AND |Either Bonus Access|)"
     },
     {
       "name": "Visit Bonus Stage I (\"Semaphores\")",
-      "category": ["Story Mode", "Bonus Stages", "Stage 1-2", "Stage 4-2", "Stage 4-4", "World 1 - Primeval Era", "World 4 - Super Future"],
+      "category": [
+        "Story Mode",
+        "Bonus Stages",
+        "Stage 1-2 Visible Bonus Stage",
+        "Stage 4-2 Hidden Bonus Stage",
+        "Stage 4-4 Visible Bonus Stage",
+        "World 1 - Primeval Era",
+        "World 4 - Super Future"
+      ],
       "region": "Game",
       "requires": "(|Primeval Era Access| AND |Throw Bonus Access|) OR (|Super Future Access| AND |Either Bonus Access|)"
     },

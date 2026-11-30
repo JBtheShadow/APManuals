@@ -23,11 +23,14 @@
     { "name": "Hyperspace Access", "requires": "|World 5 - Hyperspace| OR |Progressive World:5|" },
 
     { "name": "Ranged Remote Bombs", "requires": "{YamlDisabled(power_ups)} OR (|Power Glove| AND |Remote Control|)" },
-    { "name": "Decent Firepower", "requires": "{YamlDisabled(power_ups)} OR (|Bomb Up:5| AND |Fire Up:5| AND |Speed Up:3| AND |Heart| AND (|Piercing Bomb| OR |Remote Control|))" },
+    { "name": "Decent Firepower", "requires": "{YamlDisabled(power_ups)} OR (|Bomb Up:4| AND |Fire Up:4| AND |Speed Up:3| AND |Heart| AND (|Piercing Bomb| OR |Remote Control|))" },
     { "name": "Can Push", "requires": "{YamlDisabled(power_ups)} OR |Push|" },
     { "name": "Can Throw", "requires": "{YamlDisabled(power_ups)} OR |Power Glove|" },
+    { "name": "Can Punch or Throw", "requires": "{YamlDisabled(power_ups)} OR |Power Glove| OR |Punch|" },
+    { "name": "Multiple Lives", "requires": "{YamlDisabled(power_ups)} OR |Life Up|" },
 
-    { "name": "Bonus Access", "requires": "{YamlDisabled(player_two)} OR |Player 2|", "category": ["Bonus Stages"] },
+    { "name": "Co-Op Access", "requires": "{YamlDisabled(player_two)} OR |Player 2|", "category": ["Bonus Stages"] },
+    { "name": "Bonus Access", "requires": "|Co-Op Access| AND |Multiple Lives|", "category": ["Bonus Stages"] },
     { "name": "Either Bonus Access", "requires": "|Bonus Access| AND (|Can Push| OR |Can Throw|)", "category": ["Bonus Stages"] },
     { "name": "Push Bonus Access", "requires": "|Bonus Access| AND |Can Push|", "category": ["Bonus Stages"] },
     { "name": "Throw Bonus Access", "requires": "|Bonus Access| AND |Can Throw|", "category": ["Bonus Stages"] }
