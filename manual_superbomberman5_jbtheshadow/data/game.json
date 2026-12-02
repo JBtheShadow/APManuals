@@ -3,5 +3,7 @@
   "game": "SuperBomberman5",
   "creator": "JBtheShadow",
   "filler_item_name": ["100 Points", "200 Points", "500 Points", "1000 Points", "2000 Points", "5000 Points"],
-  "starting_items": []
+  "starting_items": [
+    { "item_categories": ["Starting Zone Unlock"], "random": 1 }
+  ]
 }

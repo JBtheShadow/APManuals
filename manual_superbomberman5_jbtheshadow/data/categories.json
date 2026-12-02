@@ -1,3 +1,9 @@
 {
-  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json"
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+
+  "Zone Unlock": { "hidden": true },
+  "Progressive Zone Unlock": { "hidden": true },
+  "Stage Unlock": { "hidden": true },
+  "Progressive Stage Unlock": { "hidden": true },
+  "Progressive Zone and Stage Unlock": { "hidden": true }
 }

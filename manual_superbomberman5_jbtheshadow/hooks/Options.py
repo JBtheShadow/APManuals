@@ -32,8 +32,24 @@ class TotalCharactersToWinWith(Range):
     range_end = 50
     default = 50
 
+class LevelGates(Choice):
+    """How will level access be gated?
+    - [zones]: Level access is gated by individual zone unlock items.
+    - [zones_progressive]: Level access is gated by a progressive zone unlock item.
+    - [stages]: Level access is gated by individual stage packs of 5 levels each.
+    - [stages_progressive]: Level access is gated by a progressive stage unlock item that grants 5 levels for their respective zone.
+    - [zones_and_stages_progressive]: Level access is gated by a progressive stage unlock item that grants 5 levels each, spanning all zones."""
+    display_name = "Level Gating"
+    option_zones = 1
+    option_zones_progressive = 2
+    option_stages = 3
+    option_stages_progressive = 4
+    option_zones_and_stages_progressive = 5
+    default = 4
+
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
+    options["level_gates"] = LevelGates
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options
