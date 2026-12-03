@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "PowerBomberman",
+  "creator": "JBtheShadow",
+  "filler_item_name": ["Free Character of Your Choice"],
+  "starting_items": [],
+  "death_link": false,
+  "starting_index": 1,
+  "unused_goals_are_locations": false
+}
