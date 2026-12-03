@@ -72,6 +72,10 @@
     {
       "name": "Zone 5 Stages 26 to 30 Access",
       "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 26 to 30 Unlock| OR |Progressive Zone 5 Stage Unlock:6| OR |Progressive Zone and Stage Unlock:18|"
+    },
+    {
+      "name": "100% Access",
+      "requires": "|@Zones:100%|"
     }
   ]
 }

@@ -36,6 +36,7 @@
     
     { "count": 18, "name": "Progressive Zone and Stage Unlock", "category": ["Zones", "Progressive Zone and Stage Unlock", "Starting Zone Unlock"], "progression": true },
 
+    { "count": 3, "name": "Honey and Kotetsu Token", "category": ["Stage Clear"], "progression_skip_balancing": true },
     { "count": 8, "name": "Boss Token", "category": ["Stage Clear"], "progression_skip_balancing": true },
     { "name": "Good Ending Credits", "category": ["Stage Clear"], "progression_skip_balancing": true },
     { "name": "Bad Ending Credits", "category": ["Stage Clear"], "progression_skip_balancing": true },
