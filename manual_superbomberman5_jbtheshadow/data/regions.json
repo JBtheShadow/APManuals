@@ -1,0 +1,449 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+
+  "Game": { "connects_to": ["Stage 1-1"], "starting": true },
+
+  "Stage 1-1": {"connects_to": ["Stage 1-1 W", "Stage 1-1 N", "Stage 1-1 E"], "requires": "|Zone 1 Stages 1 to 5 Access|"},
+  "Stage 1-1 W": {"connects_to": ["Stage 1-2"]},
+  "Stage 1-1 N": {"connects_to": ["Stage 1-5"]},
+  "Stage 1-1 E": {"connects_to": ["Stage 1-7"]},
+
+  "Stage 1-2": {"connects_to": ["Stage 1-2 W", "Stage 1-2 E"], "requires": "|Zone 1 Stages 1 to 5 Access|"},
+  "Stage 1-2 W": {"connects_to": ["Stage 1-3"]},
+  "Stage 1-2 E": {"connects_to": ["Stage 1-1"]},
+
+  "Stage 1-3": {"connects_to": ["Stage 1-3 C"], "requires": "|Zone 1 Stages 1 to 5 Access|"},
+  "Stage 1-3 C": {"connects_to": ["Stage 1-4"]},
+
+  "Stage 1-4": {"connects_to": ["Stage 1-4 NW", "Stage 1-4 SE"], "requires": "|Zone 1 Stages 1 to 5 Access|"},
+  "Stage 1-4 NW": {"connects_to": ["Stage 1-6"]},
+  "Stage 1-4 SE": {"connects_to": ["Stage 1-9"]},
+
+  "Stage 1-5": {"connects_to": ["Stage 1-5 W", "Stage 1-5 C", "Stage 1-5 E"], "requires": "|Zone 1 Stages 1 to 5 Access|"},
+  "Stage 1-5 W": {"connects_to": ["Stage 1-4"]},
+  "Stage 1-5 C": {"connects_to": ["Stage 1-6"]},
+  "Stage 1-5 E": {"connects_to": ["Stage 1-8"]},
+
+  "Stage 1-6": {"connects_to": ["Stage 1-6 NW", "Stage 1-6 NE", "Stage 1-6 SW", "Stage 1-6 SE"], "requires": "|Zone 1 Stages 6 to 10 Access|"},
+  "Stage 1-6 NW": {"connects_to": ["Stage 1-4"]},
+  "Stage 1-6 NE": {"connects_to": ["Stage 1-8"]},
+  "Stage 1-6 SW": {"connects_to": ["Stage 1-10"]},
+  "Stage 1-6 SE": {"connects_to": ["Stage 1-12"]},
+
+  "Stage 1-7": {"connects_to": ["Stage 1-7 C"], "requires": "|Zone 1 Stages 6 to 10 Access|"},
+  "Stage 1-7 C": {"connects_to": ["Stage 1-8"]},
+  
+  "Stage 1-8": {"connects_to": ["Stage 1-8 NW", "Stage 1-8 NE", "Stage 1-8 C", "Stage 1-8 SW", "Stage 1-8 SE"], "requires": "|Zone 1 Stages 6 to 10 Access|"},
+  "Stage 1-8 NW": {"connects_to": ["Stage 1-6"]},
+  "Stage 1-8 NE": {"connects_to": ["Stage 1-14"]},
+  "Stage 1-8 C": {"connects_to": ["Stage 1-13"]},
+  "Stage 1-8 SW": {"connects_to": ["Stage 1-12"]},
+  "Stage 1-8 SE": {"connects_to": ["Stage 1-15"]},
+  
+  "Stage 1-9": {"connects_to": ["Stage 1-9 W", "Stage 1-9 C", "Stage 1-9 E"], "requires": "|Zone 1 Stages 6 to 10 Access|"},
+  "Stage 1-9 W": {"connects_to": ["Stage 1-11"]},
+  "Stage 1-9 C": {"connects_to": ["Stage 1-A1"]},
+  "Stage 1-9 E": {"connects_to": ["Stage 1-10"]},
+
+  "Stage 1-10": {"connects_to": ["Stage 1-10 W", "Stage 1-10 E"], "requires": "|Zone 1 Stages 6 to 10 Access|"},
+  "Stage 1-10 W": {"connects_to": ["Stage 1-9"]},
+  "Stage 1-10 E": {"connects_to": ["Stage 1-A2"]},
+
+  "Stage 1-11": {"connects_to": ["Stage 1-11 NE", "Stage 1-11 E", "Stage 1-11 SE"], "requires": "|Zone 1 Stages 11 to 15 Access|"},
+  "Stage 1-11 NE": {"connects_to": ["Stage 1-9"]},
+  "Stage 1-11 E": {"connects_to": ["Stage 1-A1"]},
+  "Stage 1-11 SE": {"connects_to": ["Stage 1-?1"]},
+
+  "Stage 1-12": {"connects_to": ["Stage 1-12 W", "Stage 1-12 E"], "requires": "|Zone 1 Stages 11 to 15 Access|"},
+  "Stage 1-12 W": {"connects_to": ["Stage 1-A2"]},
+  "Stage 1-12 E": {"connects_to": ["Stage 1-13"]},
+
+  "Stage 1-13": {"connects_to": ["Stage 1-13 NW", "Stage 1-13 SE"], "requires": "|Zone 1 Stages 11 to 15 Access|"},
+  "Stage 1-13 NW": {"connects_to": ["Stage 1-12"]},
+  "Stage 1-13 SE": {"connects_to": ["Stage 1-A3"]},
+
+  "Stage 1-14": {"connects_to": ["Stage 1-14 W", "Stage 1-14 E"], "requires": "|Zone 1 Stages 11 to 15 Access|"},
+  "Stage 1-14 W": {"connects_to": ["Stage 1-8"]},
+  "Stage 1-14 E": {"connects_to": ["Stage 1-15"]},
+
+  "Stage 1-15": {"connects_to": ["Stage 1-15 NE"], "requires": "|Zone 1 Stages 11 to 15 Access|"},
+  "Stage 1-15 NE": {"connects_to": ["Stage 1-A3"]},
+
+  "Stage 1-A1": {"connects_to": ["Stage 1-A1 W", "Stage 1-A1 E", "Bomber Woof Boss"]},
+  "Stage 1-A1 W": {"connects_to": ["Stage 2-1"]},
+  "Stage 1-A1 E": {"connects_to": ["Stage 2-5"]},
+
+  "Stage 1-A2": {"connects_to": ["Stage 1-A2 W", "Stage 1-A2 E", "Bomber Woof Boss"]},
+  "Stage 1-A2 W": {"connects_to": ["Stage 2-9"]},
+  "Stage 1-A2 E": {"connects_to": ["Stage 2-12"]},
+
+  "Stage 1-A3": {"connects_to": ["Stage 1-A3 C", "Bomber Woof Boss"]},
+  "Stage 1-A3 C": {"connects_to": ["Stage 2-12"]},
+
+  "Stage 1-?1": {"connects_to": ["Stage 1-?1 N", "Honey and Kotetsu Boss"]},
+  "Stage 1-?1 N": {"connects_to": ["Stage 2-2"]},
+
+  "Stage 2-1": {"connects_to": ["Stage 2-1 SW", "Stage 2-1 SE"], "requires": "|Zone 2 Stages 1 to 5 Access|"},
+  "Stage 2-1 SW": {"connects_to": ["Stage 2-2"]},
+  "Stage 2-1 SE": {"connects_to": ["Stage 2-3"]},
+
+  "Stage 2-2": {"connects_to": ["Stage 2-2 W", "Stage 2-2 E"], "requires": "|Zone 2 Stages 1 to 5 Access|"},
+  "Stage 2-2 W": {"connects_to": ["Stage 2-4"]},
+  "Stage 2-2 E": {"connects_to": ["Stage 2-7"]},
+
+  "Stage 2-3": {"connects_to": ["Stage 2-3 C"], "requires": "|Zone 2 Stages 1 to 5 Access|"},
+  "Stage 2-3 C": {"connects_to": ["Stage 2-7"]},
+
+  "Stage 2-4": {"connects_to": ["Stage 2-4 S"], "requires": "|Zone 2 Stages 1 to 5 Access|"},
+  "Stage 2-4 S": {"connects_to": ["Stage 2-B1"]},
+
+  "Stage 2-5": {"connects_to": ["Stage 2-5 NW", "Stage 2-5 NE"], "requires": "|Zone 2 Stages 1 to 5 Access|"},
+  "Stage 2-5 NW": {"connects_to": ["Stage 2-3"]},
+  "Stage 2-5 NE": {"connects_to": ["Stage 2-6"]},
+
+  "Stage 2-6": {"connects_to": ["Stage 2-6 C", "Stage 2-6 SW", "Stage 2-6 S"], "requires": "|Zone 2 Stages 6 to 10 Access|"},
+  "Stage 2-6 C": {"connects_to": ["Stage 2-10"]},
+  "Stage 2-6 SW": {"connects_to": ["Stage 2-7"]},
+  "Stage 2-6 S": {"connects_to": ["Stage 2-8"]},
+
+  "Stage 2-7": {"connects_to": ["Stage 2-7 SW", "Stage 2-7 SE"], "requires": "|Zone 2 Stages 6 to 10 Access|"},
+  "Stage 2-7 SW": {"connects_to": ["Stage 2-B1"]},
+  "Stage 2-7 SE": {"connects_to": ["Stage 2-8"]},
+
+  "Stage 2-8": {"connects_to": ["Stage 2-8 C", "Stage 2-8 ESE", "Stage 2-8 SE"], "requires": "|Zone 2 Stages 6 to 10 Access|"},
+  "Stage 2-8 C": {"connects_to": ["Stage 2-B2"]},
+  "Stage 2-8 ESE": {"connects_to": ["Stage 2-7"]},
+  "Stage 2-8 SE": {"connects_to": ["Stage 2-B1"]},
+
+  "Stage 2-9": {"connects_to": ["Stage 2-9 W", "Stage 2-9 E"], "requires": "|Zone 2 Stages 6 to 10 Access|"},
+  "Stage 2-9 W": {"connects_to": ["Stage 2-6"]},
+  "Stage 2-9 E": {"connects_to": ["Stage 2-10"]},
+
+  "Stage 2-10": {"connects_to": ["Stage 2-10 N", "Stage 2-10 C", "Stage 2-10 S"], "requires": "|Zone 2 Stages 6 to 10 Access|"},
+  "Stage 2-10 N": {"connects_to": ["Stage 2-6"]},
+  "Stage 2-10 C": {"connects_to": ["Stage 2-8"]},
+  "Stage 2-10 S": {"connects_to": ["Stage 2-11"]},
+
+  "Stage 2-11": {"connects_to": ["Stage 2-11 SW", "Stage 2-11 SE"], "requires": "|Zone 2 Stages 11 to 15 Access|"},
+  "Stage 2-11 SW": {"connects_to": ["Stage 2-?2"]},
+  "Stage 2-11 SE": {"connects_to": ["Stage 2-B2"]},
+  
+  "Stage 2-12": {"connects_to": ["Stage 2-12 SW", "Stage 2-12 S", "Stage 2-12 SE"], "requires": "|Zone 2 Stages 11 to 15 Access|"},
+  "Stage 2-12 SW": {"connects_to": ["Stage 2-10"]},
+  "Stage 2-12 S": {"connects_to": ["Stage 2-13"]},
+  "Stage 2-12 SE": {"connects_to": ["Stage 2-14"]},
+  
+  "Stage 2-13": {"connects_to": ["Stage 2-13 W", "Stage 2-13 E"], "requires": "|Zone 2 Stages 11 to 15 Access|"},
+  "Stage 2-13 W": {"connects_to": ["Stage 2-11"]},
+  "Stage 2-13 E": {"connects_to": ["Stage 2-14"]},
+  
+  "Stage 2-14": {"connects_to": ["Stage 2-14 S", "Stage 2-14 SE", "Stage 2-14 ESE"], "requires": "|Zone 2 Stages 11 to 15 Access|"},
+  "Stage 2-14 S": {"connects_to": ["Stage 2-13"]},
+  "Stage 2-14 SE": {"connects_to": ["Stage 2-11"]},
+  "Stage 2-14 ESE": {"connects_to": ["Stage 2-15"]},
+
+  "Stage 2-15": {"connects_to": ["Stage 2-15 W", "Stage 2-15 SW"], "requires": "|Zone 2 Stages 11 to 15 Access|"},
+  "Stage 2-15 W": {"connects_to": ["Stage 2-C"]},
+  "Stage 2-15 SW": {"connects_to": ["Stage 2-11"]},
+
+  "Stage 2-B1": {"connects_to": ["Stage 2-B1 W", "Stage 2-B1 C", "Stage 2-B1 E", "Dave Bomber Boss"]},
+  "Stage 2-B1 W": {"connects_to": ["Stage 3-2"]},
+  "Stage 2-B1 C": {"connects_to": ["Stage 3-3"]},
+  "Stage 2-B1 E": {"connects_to": ["Stage 3-4"]},
+  
+  "Stage 2-B2": {"connects_to": ["Stage 2-B2 W", "Stage 2-B2 E", "Dave Bomber Boss"]},
+  "Stage 2-B2 W": {"connects_to": ["Stage 3-4"]},
+  "Stage 2-B2 E": {"connects_to": ["Stage 3-5"]},
+
+  "Stage 2-C": {"connects_to": ["Stage 2-C N", "Gary Bomber Boss"]},
+  "Stage 2-C N": {"connects_to": ["Stage 3-1"]},
+
+  "Stage 2-?2": {"connects_to": ["Stage 2-?2 N", "Honey and Kotetsu Boss"]},
+  "Stage 2-?2 N": {"connects_to": ["Stage 3-13"]},
+
+  "Stage 3-1": {"connects_to": ["Stage 3-1 NE"], "requires": "|Zone 3 Stages 1 to 5 Access|"},
+  "Stage 3-1 NE": {"connects_to": ["Stage 3-6"]},
+
+  "Stage 3-2": {"connects_to": ["Stage 3-2 W", "Stage 3-2 E"], "requires": "|Zone 3 Stages 1 to 5 Access|"},
+  "Stage 3-2 W": {"connects_to": ["Stage 3-7"]},
+  "Stage 3-2 E": {"connects_to": ["Stage 3-8"]},
+
+  "Stage 3-3": {"connects_to": ["Stage 3-3 S"], "requires": "|Zone 3 Stages 1 to 5 Access|"},
+  "Stage 3-3 S": {"connects_to": ["Stage 3-8"]},
+
+  "Stage 3-4": {"connects_to": ["Stage 3-4 W", "Stage 3-4 E"], "requires": "|Zone 3 Stages 1 to 5 Access|"},
+  "Stage 3-4 W": {"connects_to": ["Stage 3-8"]},
+  "Stage 3-4 E": {"connects_to": ["Stage 3-9"]},
+
+  "Stage 3-5": {"connects_to": ["Stage 3-5 N", "Stage 3-5 S"], "requires": "|Zone 3 Stages 1 to 5 Access|"},
+  "Stage 3-5 N": {"connects_to": ["Stage 3-9"]},
+  "Stage 3-5 S": {"connects_to": ["Stage 3-10"]},
+
+  "Stage 3-6": {"connects_to": ["Stage 3-6 W", "Stage 3-6 C", "Stage 3-6 E"], "requires": "|Zone 3 Stages 6 to 10 Access|"},
+  "Stage 3-6 W": {"connects_to": ["Stage 3-13"]},
+  "Stage 3-6 C": {"connects_to": ["Stage 3-14"]},
+  "Stage 3-6 E": {"connects_to": ["Stage 3-15"]},
+
+  "Stage 3-7": {"connects_to": ["Stage 3-7 W", "Stage 3-7 SE"], "requires": "|Zone 3 Stages 6 to 10 Access|"},
+  "Stage 3-7 W": {"connects_to": ["Stage 3-?3"]},
+  "Stage 3-7 SE": {"connects_to": ["Stage 3-11"]},
+
+  "Stage 3-8": {"connects_to": ["Stage 3-8 N", "Stage 3-8 SW"], "requires": "|Zone 3 Stages 6 to 10 Access|"},
+  "Stage 3-8 N": {"connects_to": ["Stage 3-9"]},
+  "Stage 3-8 SW": {"connects_to": ["Stage 3-11"]},
+
+  "Stage 3-9": {"connects_to": ["Stage 3-9 SW", "Stage 3-9 S", "Stage 3-9 SE"], "requires": "|Zone 3 Stages 6 to 10 Access|"},
+  "Stage 3-9 SW": {"connects_to": ["Stage 3-8"]},
+  "Stage 3-9 S": {"connects_to": ["Stage 3-11"]},
+  "Stage 3-9 SE": {"connects_to": ["Stage 3-12"]},
+
+  "Stage 3-10": {"connects_to": ["Stage 3-10 W", "Stage 3-10 E"], "requires": "|Zone 3 Stages 6 to 10 Access|"},
+  "Stage 3-10 W": {"connects_to": ["Stage 3-12"]}, 
+  "Stage 3-10 E": {"connects_to": ["Stage 3-13"]},
+
+  "Stage 3-11": {"connects_to": ["Stage 3-11 C"], "requires": "|Zone 3 Stages 11 to 15 Access|"},
+  "Stage 3-11 C": {"connects_to": ["Stage 3-D"]},
+
+  "Stage 3-12": {"connects_to": ["Stage 3-12 SW", "Stage 3-12 SE"], "requires": "|Zone 3 Stages 11 to 15 Access|"},
+  "Stage 3-12 SW": {"connects_to": ["Stage 3-E1"]},
+  "Stage 3-12 SE": {"connects_to": ["Stage 3-13"]},
+
+  "Stage 3-13": {"connects_to": ["Stage 3-13 W", "Stage 3-13 S"], "requires": "|Zone 3 Stages 11 to 15 Access|"},
+  "Stage 3-13 W": {"connects_to": ["Stage 3-E2"]},
+  "Stage 3-13 S": {"connects_to": ["Stage 3-12"]},
+
+  "Stage 3-14": {"connects_to": ["Stage 3-14 N"], "requires": "|Zone 3 Stages 11 to 15 Access|"},
+  "Stage 3-14 N": {"connects_to": ["Stage 3-E2"]},
+
+  "Stage 3-15": {"connects_to": ["Stage 3-15 W"], "requires": "|Zone 3 Stages 11 to 15 Access|"},
+  "Stage 3-15 W": {"connects_to": ["Stage 3-E2"]},
+  
+  "Stage 3-D": {"connects_to": ["Stage 3-D W", "Stage 3-D C", "Stage 3-D E", "Pirate Bomber and Subordinate Bomber Boss"]},
+  "Stage 3-D W": {"connects_to": ["Stage 4-2"]},
+  "Stage 3-D C": {"connects_to": ["Stage 4-3"]},
+  "Stage 3-D E": {"connects_to": ["Stage 4-4"]},
+  
+  "Stage 3-E1": {"connects_to": ["Stage 3-E1 W", "Stage 3-E1 E", "Muscle Bomber Boss"]},
+  "Stage 3-E1 W": {"connects_to": ["Stage 4-4"]},
+  "Stage 3-E1 E": {"connects_to": ["Stage 4-5"]},
+  
+  "Stage 3-E2": {"connects_to": ["Stage 3-E2 W", "Stage 3-E2 E", "Muscle Bomber Boss"]},
+  "Stage 3-E2 W": {"connects_to": ["Stage 4-5"]},
+  "Stage 3-E2 E": {"connects_to": ["Stage 4-6"]},
+  
+  "Stage 3-?3": {"connects_to": ["Stage 3-?3 N", "Honey and Kotetsu Boss"]},
+  "Stage 3-?3 N": {"connects_to": ["Stage 4-1"]},
+
+  "Stage 4-1": {"connects_to": ["Stage 4-1 S", "Stage 4-1 SE"], "requires": "|Zone 4 Stages 1 to 5 Access|"},
+  "Stage 4-1 S": {"connects_to": ["Stage 4-8"]},
+  "Stage 4-1 SE": {"connects_to": ["Stage 4-2"]},
+
+  "Stage 4-2": {"connects_to": ["Stage 4-2 NW", "Stage 4-2 NE"], "requires": "|Zone 4 Stages 1 to 5 Access|"},
+  "Stage 4-2 NW": {"connects_to": ["Stage 4-1"]},
+  "Stage 4-2 NE": {"connects_to": ["Stage 4-9"]},
+
+  "Stage 4-3": {"connects_to": ["Stage 4-3 NW", "Stage 4-3 NE", "Stage 4-3 S"], "requires": "|Zone 4 Stages 1 to 5 Access|"},
+  "Stage 4-3 NW": {"connects_to": ["Stage 4-9"]},
+  "Stage 4-3 NE": {"connects_to": ["Stage 4-11"]},
+  "Stage 4-3 S": {"connects_to": ["Stage 4-10"]},
+
+  "Stage 4-4": {"connects_to": ["Stage 4-4 SE"], "requires": "|Zone 4 Stages 1 to 5 Access|"},
+  "Stage 4-4 SE": {"connects_to": ["Stage 4-11"]},
+  
+  "Stage 4-5": {"connects_to": ["Stage 4-5 SW", "Stage 4-5 S"], "requires": "|Zone 4 Stages 1 to 5 Access|"},
+  "Stage 4-5 SW": {"connects_to": ["Stage 4-12"]},
+  "Stage 4-5 S": {"connects_to": ["Stage 4-13"]},
+  
+  "Stage 4-6": {"connects_to": ["Stage 4-6 NW", "Stage 4-6 NE", "Stage 4-6 SW", "Stage 4-6 SE"], "requires": "|Zone 4 Stages 6 to 10 Access|"},
+  "Stage 4-6 NW": {"connects_to": ["Stage 4-13"]},
+  "Stage 4-6 NE": {"connects_to": ["Stage 4-7"]},
+  "Stage 4-6 SW": {"connects_to": ["Stage 4-14"]},
+  "Stage 4-6 SE": {"connects_to": ["Stage 4-15"]},
+  
+  "Stage 4-7": {"connects_to": ["Stage 4-7 NW", "Stage 4-7 NE"], "requires": "|Zone 4 Stages 6 to 10 Access|"},
+  "Stage 4-7 NW": {"connects_to": ["Stage 4-6"]},
+  "Stage 4-7 NE": {"connects_to": ["Stage 4-15"]},
+  
+  "Stage 4-8": {"connects_to": ["Stage 4-8 N"], "requires": "|Zone 4 Stages 6 to 10 Access|"},
+  "Stage 4-8 N": {"connects_to": ["Stage 4-F"]},
+
+  "Stage 4-9": {"connects_to": ["Stage 4-9 N"], "requires": "|Zone 4 Stages 6 to 10 Access|"},
+  "Stage 4-9 N": {"connects_to": ["Stage 4-F"]},
+
+  "Stage 4-10": {"connects_to": ["Stage 4-10 C", "Stage 4-10 S"], "requires": "|Zone 4 Stages 6 to 10 Access|"},
+  "Stage 4-10 C": {"connects_to": ["Stage 4-F"]},
+  "Stage 4-10 S": {"connects_to": ["Stage 4-11"]},
+
+  "Stage 4-11": {"connects_to": ["Stage 4-11 NW", "Stage 4-11 SE"], "requires": "|Zone 4 Stages 11 to 15 Access|"},
+  "Stage 4-11 NW": {"connects_to": ["Stage 4-10"]},  
+  "Stage 4-11 SE": {"connects_to": ["Stage 4-G"]},  
+
+  "Stage 4-12": {"connects_to": ["Stage 4-12 S"], "requires": "|Zone 4 Stages 11 to 15 Access|"},
+  "Stage 4-12 S": {"connects_to": ["Stage 4-G"]},
+
+  "Stage 4-13": {"connects_to": ["Stage 4-13 SW", "Stage 4-13 SE"], "requires": "|Zone 4 Stages 11 to 15 Access|"},
+  "Stage 4-13 SW": {"connects_to": ["Stage 4-G"]},  
+  "Stage 4-13 SE": {"connects_to": ["Stage 4-14"]},
+
+  "Stage 4-14": {"connects_to": ["Stage 4-14 C", "Stage 4-14 SE"], "requires": "|Zone 4 Stages 11 to 15 Access|"},
+  "Stage 4-14 C": {"connects_to": ["Stage 4-13"]},  
+  "Stage 4-14 SE": {"connects_to": ["Stage 4-H"]},
+
+  "Stage 4-15": {"connects_to": ["Stage 4-15 C"], "requires": "|Zone 4 Stages 11 to 15 Access|"},
+  "Stage 4-15 C": {"connects_to": ["Stage 4-H"]},
+
+  "Stage 4-F": {"connects_to": ["Stage 4-F W", "Stage 4-F C", "Stage 4-F E", "Iron Mask Bomber Boss"]},
+  "Stage 4-F W": {"connects_to": ["Stage 5-1"]},
+  "Stage 4-F C": {"connects_to": ["Stage 5-2"]},
+  "Stage 4-F E": {"connects_to": ["Stage 5-3"]},
+
+  "Stage 4-G": {"connects_to": ["Stage 4-G W", "Stage 4-G C", "Stage 4-G E", "Baron Bombano Boss"]},
+  "Stage 4-G W": {"connects_to": ["Stage 5-4"]},
+  "Stage 4-G C": {"connects_to": ["Stage 5-5"]},
+  "Stage 4-G E": {"connects_to": ["Stage 5-6"]},
+
+  "Stage 4-H": {"connects_to": ["Stage 4-H W", "Stage 4-H E", "Plunder Bomber Boss"]},
+  "Stage 4-H W": {"connects_to": ["Stage 5-7"]},  
+  "Stage 4-H E": {"connects_to": ["Stage 5-8"]},
+
+  "Stage 5-1": {"connects_to": ["Stage 5-1 NW", "Stage 5-1 N", "Stage 5-1 NE"], "requires": "|Zone 5 Stages 1 to 5 Access|"},
+  "Stage 5-1 NW": {"connects_to": ["Stage 5-9"]},
+  "Stage 5-1 N": {"connects_to": ["Stage 5-10"]},
+  "Stage 5-1 NE": {"connects_to": ["Stage 5-2"]},
+  
+  "Stage 5-2": {"connects_to": ["Stage 5-2 N", "Stage 5-2 S"], "requires": "|Zone 5 Stages 1 to 5 Access|"},
+  "Stage 5-2 N": {"connects_to": ["Stage 5-3"]},
+  "Stage 5-2 S": {"connects_to": ["Stage 5-1"]},
+  
+  "Stage 5-3": {"connects_to": ["Stage 5-3 SW", "Stage 5-3 S", "Stage 5-3 SE"], "requires": "|Zone 5 Stages 1 to 5 Access|"},
+  "Stage 5-3 SW": {"connects_to": ["Stage 5-2"]},
+  "Stage 5-3 S": {"connects_to": ["Stage 5-10"]},
+  "Stage 5-3 SE": {"connects_to": ["Stage 5-11"]},
+  
+  "Stage 5-4": {"connects_to": ["Stage 5-4 W"], "requires": "|Zone 5 Stages 1 to 5 Access|"},
+  "Stage 5-4 W": {"connects_to": ["Stage 5-12"]},
+  
+  "Stage 5-5": {"connects_to": ["Stage 5-5 N", "Stage 5-5 W", "Stage 5-5 E"], "requires": "|Zone 5 Stages 1 to 5 Access|"},
+  "Stage 5-5 N": {"connects_to": ["Stage 5-13"]},
+  "Stage 5-5 W": {"connects_to": ["Stage 5-12"]},
+  "Stage 5-5 E": {"connects_to": ["Stage 5-14"]},
+  
+  "Stage 5-6": {"connects_to": ["Stage 5-6 S", "Stage 5-6 SE"], "requires": "|Zone 5 Stages 6 to 10 Access|"},
+  "Stage 5-6 S": {"connects_to": ["Stage 5-14"]},
+  "Stage 5-6 SE": {"connects_to": ["Stage 5-7"]},
+  
+  "Stage 5-7": {"connects_to": ["Stage 5-7 SW", "Stage 5-7 S", "Stage 5-7 SE"], "requires": "|Zone 5 Stages 6 to 10 Access|"},
+  "Stage 5-7 SW": {"connects_to": ["Stage 5-6"]},
+  "Stage 5-7 S": {"connects_to": ["Stage 5-22"]},
+  "Stage 5-7 SE": {"connects_to": ["Stage 5-15"]},
+  
+  "Stage 5-8": {"connects_to": ["Stage 5-8 S"], "requires": "|Zone 5 Stages 6 to 10 Access|"},
+  "Stage 5-8 S": {"connects_to": ["Stage 5-15"]},
+  
+  "Stage 5-9": {"connects_to": ["Stage 5-9 SE"], "requires": "|Zone 5 Stages 6 to 10 Access|"},
+  "Stage 5-9 SE": {"connects_to": ["Stage 5-10"]},
+  
+  "Stage 5-10": {"connects_to": ["Stage 5-10 SW", "Stage 5-10 SE"], "requires": "|Zone 5 Stages 6 to 10 Access|"},
+  "Stage 5-10 SW": {"connects_to": ["Stage 5-16"]},
+  "Stage 5-10 SE": {"connects_to": ["Stage 5-10"]},
+  
+  "Stage 5-11": {"connects_to": ["Stage 5-11 SW"], "requires": "|Zone 5 Stages 11 to 15 Access|"},
+  "Stage 5-11 SW": {"connects_to": ["Stage 5-10"]},
+  
+  "Stage 5-12": {"connects_to": ["Stage 5-12 SW", "Stage 5-12 SE"], "requires": "|Zone 5 Stages 11 to 15 Access|"},
+  "Stage 5-12 SW": {"connects_to": ["Stage 5-19"]},
+  "Stage 5-12 SE": {"connects_to": ["Stage 5-13"]},
+  
+  "Stage 5-13": {"connects_to": ["Stage 5-13 NW", "Stage 5-13 NE", "Stage 5-13 SW", "Stage 5-13 SE"], "requires": "|Zone 5 Stages 11 to 15 Access|"},
+  "Stage 5-13 NW": {"connects_to": ["Stage 5-12"]},
+  "Stage 5-13 NE": {"connects_to": ["Stage 5-14"]},
+  "Stage 5-13 SW": {"connects_to": ["Stage 5-19"]},
+  "Stage 5-13 SE": {"connects_to": ["Stage 5-21"]},
+
+  "Stage 5-14": {"connects_to": ["Stage 5-14 W", "Stage 5-14 E"], "requires": "|Zone 5 Stages 11 to 15 Access|"},
+  "Stage 5-14 W": {"connects_to": ["Stage 5-13"]},
+  "Stage 5-14 E": {"connects_to": ["Stage 5-21"]},
+
+  "Stage 5-15": {"connects_to": ["Stage 5-15 C", "Stage 5-15 E"], "requires": "|Zone 5 Stages 11 to 15 Access|"},
+  "Stage 5-15 C": {"connects_to": ["Stage 5-22"]},
+  "Stage 5-15 E": {"connects_to": ["Stage 5-23"]},
+
+  "Stage 5-16": {"connects_to": ["Stage 5-16 SW", "Stage 5-16 S", "Stage 5-16 SE"], "requires": "|Zone 5 Stages 16 to 20 Access|"},
+  "Stage 5-16 SW": {"connects_to": ["Stage 5-24"]},
+  "Stage 5-16 S": {"connects_to": ["Stage 5-25"]},
+  "Stage 5-16 SE": {"connects_to": ["Stage 5-17"]},
+
+  "Stage 5-17": {"connects_to": ["Stage 5-17 W", "Stage 5-17 E"], "requires": "|Zone 5 Stages 16 to 20 Access|"},
+  "Stage 5-17 W": {"connects_to": ["Stage 5-16"]},
+  "Stage 5-17 E": {"connects_to": ["Stage 5-18"]},
+
+  "Stage 5-18": {"connects_to": ["Stage 5-18 W", "Stage 5-18 C", "Stage 5-18 E"], "requires": "|Zone 5 Stages 16 to 20 Access|"},
+  "Stage 5-18 W": {"connects_to": ["Stage 5-17"]},
+  "Stage 5-18 C": {"connects_to": ["Stage 5-25"]},
+  "Stage 5-18 E": {"connects_to": ["Stage 5-26"]},
+
+  "Stage 5-19": {"connects_to": ["Stage 5-19 NW", "Stage 5-19 SW"], "requires": "|Zone 5 Stages 16 to 20 Access|"},
+  "Stage 5-19 NW": {"connects_to": ["Stage 5-20"]},
+  "Stage 5-19 SW": {"connects_to": ["Stage 5-27"]},
+
+  "Stage 5-20": {"connects_to": ["Stage 5-20 SW", "Stage 5-20 SSW", "Stage 5-20 SSE", "Stage 5-20 SE"], "requires": "|Zone 5 Stages 16 to 20 Access|"},
+  "Stage 5-20 SW": {"connects_to": ["Stage 5-19"]},
+  "Stage 5-20 SSW": {"connects_to": ["Stage 5-27"]},
+  "Stage 5-20 SSE": {"connects_to": ["Stage 5-28"]},
+  "Stage 5-20 SE": {"connects_to": ["Stage 5-21"]},
+
+  "Stage 5-21": {"connects_to": ["Stage 5-21 SW", "Stage 5-21 SE"], "requires": "|Zone 5 Stages 21 to 25 Access|"},
+  "Stage 5-21 SW": {"connects_to": ["Stage 5-20"]},
+  "Stage 5-21 SE": {"connects_to": ["Stage 5-28"]},
+
+  "Stage 5-22": {"connects_to": ["Stage 5-22 SW", "Stage 5-22 SE", "Stage 5-22 S"], "requires": "|Zone 5 Stages 21 to 25 Access|"},
+  "Stage 5-22 SW": {"connects_to": ["Stage 5-29"]},
+  "Stage 5-22 SE": {"connects_to": ["Stage 5-23"]},
+  "Stage 5-22 S": {"connects_to": ["Stage 5-30"]},
+
+  "Stage 5-23": {"connects_to": ["Stage 5-23 SW", "Stage 5-23 SE"], "requires": "|Zone 5 Stages 21 to 25 Access|"},
+  "Stage 5-23 SW": {"connects_to": ["Stage 5-22"]},
+  "Stage 5-23 SE": {"connects_to": ["Stage 5-30"]},
+
+  "Stage 5-24": {"connects_to": ["Stage 5-24 SW", "Stage 5-24 SE"], "requires": "|Zone 5 Stages 21 to 25 Access|"},
+  "Stage 5-24 SW": {"connects_to": ["Stage 5-I"]},
+  "Stage 5-24 SE": {"connects_to": ["Stage 5-25"]},
+
+  "Stage 5-25": {"connects_to": ["Stage 5-25 SW", "Stage 5-25 SE", "Stage 5-25 S"], "requires": "|Zone 5 Stages 21 to 25 Access|"},
+  "Stage 5-25 SW": {"connects_to": ["Stage 5-24"]},
+  "Stage 5-25 SE": {"connects_to": ["Stage 5-26"]},
+  "Stage 5-25 S": {"connects_to": ["Stage 5-I"]},
+
+  "Stage 5-26": {"connects_to": ["Stage 5-26 N", "Stage 5-26 NE"], "requires": "|Zone 5 Stages 26 to 30 Access|"},
+  "Stage 5-26 N": {"connects_to": ["Stage 5-I"]},
+  "Stage 5-26 NE": {"connects_to": ["Stage 5-25"]},
+
+  "Stage 5-27": {"connects_to": ["Stage 5-27 S"], "requires": "|Zone 5 Stages 26 to 30 Access|"},
+  "Stage 5-27 S": {"connects_to": ["Stage 5-J1"]},
+
+  "Stage 5-28": {"connects_to": ["Stage 5-28 NW", "Stage 5-28 SW"], "requires": "|Zone 5 Stages 26 to 30 Access|"},
+  "Stage 5-28 NW": {"connects_to": ["Stage 5-J1"]},
+  "Stage 5-28 SW": {"connects_to": ["Stage 5-J2"]},
+
+  "Stage 5-29": {"connects_to": ["Stage 5-29 C"], "requires": "|Zone 5 Stages 26 to 30 Access|"},
+  "Stage 5-29 C": {"connects_to": ["Stage 5-J2"]},
+
+  "Stage 5-30": {"connects_to": ["Stage 5-30 C"], "requires": "|Zone 5 Stages 26 to 30 Access|"},
+  "Stage 5-30 C": {"connects_to": ["Stage 5-J2"]},
+
+  "Stage 5-I": {"connects_to": ["Good Ending Boss"]},
+  "Stage 5-J1": {"connects_to": ["Bad Ending Boss"]},
+  "Stage 5-J2": {"connects_to": ["Bad Ending Boss"]},
+
+  "Bomber Woof Boss": {},
+  "Dave Bomber Boss": {},
+  "Gary Bomber Boss": {},
+  "Pirate Bomber and Subordinate Bomber Boss": {},
+  "Muscle Bomber Boss": {},
+  "Iron Mask Bomber Boss": {},
+  "Baron Bombano Boss": {},
+  "Plunder Bomber Boss": {},
+  "Honey and Kotetsu Boss": {},
+  "Good Ending Boss": {},
+  "Bad Ending Boss": {}
+}

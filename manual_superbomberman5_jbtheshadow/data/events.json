@@ -1,0 +1,81 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
+  "data": [
+    {
+      "name": "Zone 1 Stages 1 to 5 Access",
+      "requires": "|Zone 1 Unlock| OR |Progressive Zone Unlock:1| OR |Zone 1 Stages 1 to 5 Unlock| OR |Progressive Zone 1 Stage Unlock:1| OR |Progressive Zone and Stage Unlock:1|"
+    },
+    {
+      "name": "Zone 1 Stages 6 to 10 Access",
+      "requires": "|Zone 1 Unlock| OR |Progressive Zone Unlock:1| OR |Zone 1 Stages 6 to 10 Unlock| OR |Progressive Zone 1 Stage Unlock:2| OR |Progressive Zone and Stage Unlock:2|"
+    },
+    {
+      "name": "Zone 1 Stages 11 to 15 Access",
+      "requires": "|Zone 1 Unlock| OR |Progressive Zone Unlock:1| OR |Zone 1 Stages 11 to 15 Unlock| OR |Progressive Zone 1 Stage Unlock:3| OR |Progressive Zone and Stage Unlock:3|"
+    },
+    {
+      "name": "Zone 2 Stages 1 to 5 Access",
+      "requires": "|Zone 2 Unlock| OR |Progressive Zone Unlock:2| OR |Zone 2 Stages 1 to 5 Unlock| OR |Progressive Zone 2 Stage Unlock:1| OR |Progressive Zone and Stage Unlock:4|"
+    },
+    {
+      "name": "Zone 2 Stages 6 to 10 Access",
+      "requires": "|Zone 2 Unlock| OR |Progressive Zone Unlock:2| OR |Zone 2 Stages 6 to 10 Unlock| OR |Progressive Zone 2 Stage Unlock:2| OR |Progressive Zone and Stage Unlock:5|"
+    },
+    {
+      "name": "Zone 2 Stages 11 to 15 Access",
+      "requires": "|Zone 2 Unlock| OR |Progressive Zone Unlock:2| OR |Zone 2 Stages 11 to 15 Unlock| OR |Progressive Zone 2 Stage Unlock:3| OR |Progressive Zone and Stage Unlock:6|"
+    },
+    {
+      "name": "Zone 3 Stages 1 to 5 Access",
+      "requires": "|Zone 3 Unlock| OR |Progressive Zone Unlock:3| OR |Zone 3 Stages 1 to 5 Unlock| OR |Progressive Zone 3 Stage Unlock:1| OR |Progressive Zone and Stage Unlock:7|"
+    },
+    {
+      "name": "Zone 3 Stages 6 to 10 Access",
+      "requires": "|Zone 3 Unlock| OR |Progressive Zone Unlock:3| OR |Zone 3 Stages 6 to 10 Unlock| OR |Progressive Zone 3 Stage Unlock:2| OR |Progressive Zone and Stage Unlock:8|"
+    },
+    {
+      "name": "Zone 3 Stages 11 to 15 Access",
+      "requires": "|Zone 3 Unlock| OR |Progressive Zone Unlock:3| OR |Zone 3 Stages 11 to 15 Unlock| OR |Progressive Zone 3 Stage Unlock:3| OR |Progressive Zone and Stage Unlock:9|"
+    },
+    {
+      "name": "Zone 4 Stages 1 to 5 Access",
+      "requires": "|Zone 4 Unlock| OR |Progressive Zone Unlock:4| OR |Zone 4 Stages 1 to 5 Unlock| OR |Progressive Zone 4 Stage Unlock:1| OR |Progressive Zone and Stage Unlock:10|"
+    },
+    {
+      "name": "Zone 4 Stages 6 to 10 Access",
+      "requires": "|Zone 4 Unlock| OR |Progressive Zone Unlock:4| OR |Zone 4 Stages 6 to 10 Unlock| OR |Progressive Zone 4 Stage Unlock:2| OR |Progressive Zone and Stage Unlock:11|"
+    },
+    {
+      "name": "Zone 4 Stages 11 to 15 Access",
+      "requires": "|Zone 4 Unlock| OR |Progressive Zone Unlock:4| OR |Zone 4 Stages 11 to 15 Unlock| OR |Progressive Zone 4 Stage Unlock:3| OR |Progressive Zone and Stage Unlock:12|"
+    },
+    {
+      "name": "Zone 5 Stages 1 to 5 Access",
+      "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 1 to 5 Unlock| OR |Progressive Zone 5 Stage Unlock:1| OR |Progressive Zone and Stage Unlock:13|"
+    },
+    {
+      "name": "Zone 5 Stages 6 to 10 Access",
+      "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 6 to 10 Unlock| OR |Progressive Zone 5 Stage Unlock:2| OR |Progressive Zone and Stage Unlock:14|"
+    },
+    {
+      "name": "Zone 5 Stages 11 to 15 Access",
+      "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 11 to 15 Unlock| OR |Progressive Zone 5 Stage Unlock:3| OR |Progressive Zone and Stage Unlock:15|"
+    },
+    {
+      "name": "Zone 5 Stages 16 to 20 Access",
+      "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 16 to 20 Unlock| OR |Progressive Zone 5 Stage Unlock:4| OR |Progressive Zone and Stage Unlock:16|"
+    },
+    {
+      "name": "Zone 5 Stages 21 to 25 Access",
+      "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 21 to 25 Unlock| OR |Progressive Zone 5 Stage Unlock:5| OR |Progressive Zone and Stage Unlock:17|"
+    },
+    {
+      "name": "Zone 5 Stages 26 to 30 Access",
+      "requires": "|Zone 5 Unlock| OR |Progressive Zone Unlock:5| OR |Zone 5 Stages 26 to 30 Unlock| OR |Progressive Zone 5 Stage Unlock:6| OR |Progressive Zone and Stage Unlock:18|"
+    },
+    {
+      "name": "100% Access",
+      "requires": "|@Zones:100%|"
+    }
+  ]
+}

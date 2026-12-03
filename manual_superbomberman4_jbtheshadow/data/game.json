@@ -9,8 +9,18 @@
       "random": 1
     },
     {
-      "items": ["Bomb Up", "Fire Up", "Fire Up", "Speed Up"],
-      "random": 4,
+      "items": ["Bomb Up"],
+      "random": 1,
+      "yaml_option": ["power_ups"]
+    },
+    {
+      "items": ["Fire Up"],
+      "random": 2,
+      "yaml_option": ["power_ups"]
+    },
+    {
+      "items": ["Speed Up"],
+      "random": 1,
       "yaml_option": ["power_ups"]
     },
     {
