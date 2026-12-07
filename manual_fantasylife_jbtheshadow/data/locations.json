@@ -30151,10 +30151,7 @@
         "Bingo Row 1",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 2",
@@ -30163,10 +30160,7 @@
         "Bingo Row 1",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 3",
@@ -30175,10 +30169,7 @@
         "Bingo Row 1",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 4",
@@ -30187,10 +30178,7 @@
         "Bingo Row 1",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 5",
@@ -30199,10 +30187,7 @@
         "Bingo Row 1",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 6",
@@ -30211,10 +30196,7 @@
         "Bingo Row 1",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 7",
@@ -30223,10 +30205,7 @@
         "Bingo Row 1",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 8",
@@ -30235,10 +30214,7 @@
         "Bingo Row 1",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1 Column 9",
@@ -30247,10 +30223,7 @@
         "Bingo Row 1",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 1",
@@ -30259,10 +30232,7 @@
         "Bingo Row 2",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 2",
@@ -30271,10 +30241,7 @@
         "Bingo Row 2",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 3",
@@ -30283,10 +30250,7 @@
         "Bingo Row 2",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 4",
@@ -30295,10 +30259,7 @@
         "Bingo Row 2",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 5",
@@ -30307,10 +30268,7 @@
         "Bingo Row 2",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 6",
@@ -30319,10 +30277,7 @@
         "Bingo Row 2",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 7",
@@ -30331,10 +30286,7 @@
         "Bingo Row 2",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 8",
@@ -30343,10 +30295,7 @@
         "Bingo Row 2",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 2 Column 9",
@@ -30355,10 +30304,7 @@
         "Bingo Row 2",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 1",
@@ -30367,10 +30313,7 @@
         "Bingo Row 3",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 2",
@@ -30379,10 +30322,7 @@
         "Bingo Row 3",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 3",
@@ -30391,10 +30331,7 @@
         "Bingo Row 3",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 4",
@@ -30403,10 +30340,7 @@
         "Bingo Row 3",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 5",
@@ -30415,10 +30349,7 @@
         "Bingo Row 3",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 6",
@@ -30427,10 +30358,7 @@
         "Bingo Row 3",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 7",
@@ -30439,10 +30367,7 @@
         "Bingo Row 3",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 8",
@@ -30451,10 +30376,7 @@
         "Bingo Row 3",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 3 Column 9",
@@ -30463,10 +30385,7 @@
         "Bingo Row 3",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 1",
@@ -30475,10 +30394,7 @@
         "Bingo Row 4",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 2",
@@ -30487,10 +30403,7 @@
         "Bingo Row 4",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 3",
@@ -30499,10 +30412,7 @@
         "Bingo Row 4",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 4",
@@ -30511,10 +30421,7 @@
         "Bingo Row 4",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 5",
@@ -30523,10 +30430,7 @@
         "Bingo Row 4",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 6",
@@ -30535,10 +30439,7 @@
         "Bingo Row 4",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 7",
@@ -30547,10 +30448,7 @@
         "Bingo Row 4",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 8",
@@ -30559,10 +30457,7 @@
         "Bingo Row 4",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 4 Column 9",
@@ -30571,10 +30466,7 @@
         "Bingo Row 4",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 1",
@@ -30583,10 +30475,7 @@
         "Bingo Row 5",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 2",
@@ -30595,10 +30484,7 @@
         "Bingo Row 5",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 3",
@@ -30607,10 +30493,7 @@
         "Bingo Row 5",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 4",
@@ -30619,10 +30502,7 @@
         "Bingo Row 5",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 5",
@@ -30631,10 +30511,7 @@
         "Bingo Row 5",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 6",
@@ -30643,10 +30520,7 @@
         "Bingo Row 5",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 7",
@@ -30655,10 +30529,7 @@
         "Bingo Row 5",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 8",
@@ -30667,10 +30538,7 @@
         "Bingo Row 5",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 5 Column 9",
@@ -30679,10 +30547,7 @@
         "Bingo Row 5",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 1",
@@ -30691,10 +30556,7 @@
         "Bingo Row 6",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 2",
@@ -30703,10 +30565,7 @@
         "Bingo Row 6",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 3",
@@ -30715,10 +30574,7 @@
         "Bingo Row 6",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 4",
@@ -30727,10 +30583,7 @@
         "Bingo Row 6",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 5",
@@ -30739,10 +30592,7 @@
         "Bingo Row 6",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 6",
@@ -30751,10 +30601,7 @@
         "Bingo Row 6",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 7",
@@ -30763,10 +30610,7 @@
         "Bingo Row 6",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 8",
@@ -30775,10 +30619,7 @@
         "Bingo Row 6",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 6 Column 9",
@@ -30787,10 +30628,7 @@
         "Bingo Row 6",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 1",
@@ -30799,10 +30637,7 @@
         "Bingo Row 7",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 2",
@@ -30811,10 +30646,7 @@
         "Bingo Row 7",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 3",
@@ -30823,10 +30655,7 @@
         "Bingo Row 7",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 4",
@@ -30835,10 +30664,7 @@
         "Bingo Row 7",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 5",
@@ -30847,10 +30673,7 @@
         "Bingo Row 7",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 6",
@@ -30859,10 +30682,7 @@
         "Bingo Row 7",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 7",
@@ -30871,10 +30691,7 @@
         "Bingo Row 7",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 8",
@@ -30883,10 +30700,7 @@
         "Bingo Row 7",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 7 Column 9",
@@ -30895,10 +30709,7 @@
         "Bingo Row 7",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 1",
@@ -30907,10 +30718,7 @@
         "Bingo Row 8",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 2",
@@ -30919,10 +30727,7 @@
         "Bingo Row 8",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 3",
@@ -30931,10 +30736,7 @@
         "Bingo Row 8",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 4",
@@ -30943,10 +30745,7 @@
         "Bingo Row 8",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 5",
@@ -30955,10 +30754,7 @@
         "Bingo Row 8",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 6",
@@ -30967,10 +30763,7 @@
         "Bingo Row 8",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 7",
@@ -30979,10 +30772,7 @@
         "Bingo Row 8",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 8",
@@ -30991,10 +30781,7 @@
         "Bingo Row 8",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 8 Column 9",
@@ -31003,10 +30790,7 @@
         "Bingo Row 8",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 1",
@@ -31015,10 +30799,7 @@
         "Bingo Row 9",
         "Bingo Column 1"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 2",
@@ -31027,10 +30808,7 @@
         "Bingo Row 9",
         "Bingo Column 2"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 3",
@@ -31039,10 +30817,7 @@
         "Bingo Row 9",
         "Bingo Column 3"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 4",
@@ -31051,10 +30826,7 @@
         "Bingo Row 9",
         "Bingo Column 4"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 5",
@@ -31063,10 +30835,7 @@
         "Bingo Row 9",
         "Bingo Column 5"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 6",
@@ -31075,10 +30844,7 @@
         "Bingo Row 9",
         "Bingo Column 6"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 7",
@@ -31087,10 +30853,7 @@
         "Bingo Row 9",
         "Bingo Column 7"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 8",
@@ -31099,10 +30862,7 @@
         "Bingo Row 9",
         "Bingo Column 8"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 9 Column 9",
@@ -31111,10 +30871,7 @@
         "Bingo Row 9",
         "Bingo Column 9"
       ],
-      "prehint": true,
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "prehint": true
     },
     {
       "name": "Bingo Board Row 1",
@@ -31124,10 +30881,7 @@
         "Bingo Rows",
         "Bingo Row 1"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 1])} AND {OptOne([Bingo Board Row 1 Column 2])} AND {OptOne([Bingo Board Row 1 Column 3])} AND {OptOne([Bingo Board Row 1 Column 4])} AND {OptOne([Bingo Board Row 1 Column 5])} AND {OptOne([Bingo Board Row 1 Column 6])} AND {OptOne([Bingo Board Row 1 Column 7])} AND {OptOne([Bingo Board Row 1 Column 8])} AND {OptOne([Bingo Board Row 1 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 1])} AND {OptOne([Bingo Board Row 1 Column 2])} AND {OptOne([Bingo Board Row 1 Column 3])} AND {OptOne([Bingo Board Row 1 Column 4])} AND {OptOne([Bingo Board Row 1 Column 5])} AND {OptOne([Bingo Board Row 1 Column 6])} AND {OptOne([Bingo Board Row 1 Column 7])} AND {OptOne([Bingo Board Row 1 Column 8])} AND {OptOne([Bingo Board Row 1 Column 9])}"
     },
     {
       "name": "Bingo Board Row 2",
@@ -31137,10 +30891,7 @@
         "Bingo Rows",
         "Bingo Row 2"
       ],
-      "requires": "{OptOne([Bingo Board Row 2 Column 1])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 2 Column 3])} AND {OptOne([Bingo Board Row 2 Column 4])} AND {OptOne([Bingo Board Row 2 Column 5])} AND {OptOne([Bingo Board Row 2 Column 6])} AND {OptOne([Bingo Board Row 2 Column 7])} AND {OptOne([Bingo Board Row 2 Column 8])} AND {OptOne([Bingo Board Row 2 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 2 Column 1])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 2 Column 3])} AND {OptOne([Bingo Board Row 2 Column 4])} AND {OptOne([Bingo Board Row 2 Column 5])} AND {OptOne([Bingo Board Row 2 Column 6])} AND {OptOne([Bingo Board Row 2 Column 7])} AND {OptOne([Bingo Board Row 2 Column 8])} AND {OptOne([Bingo Board Row 2 Column 9])}"
     },
     {
       "name": "Bingo Board Row 3",
@@ -31150,10 +30901,7 @@
         "Bingo Rows",
         "Bingo Row 3"
       ],
-      "requires": "{OptOne([Bingo Board Row 3 Column 1])} AND {OptOne([Bingo Board Row 3 Column 2])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 3 Column 4])} AND {OptOne([Bingo Board Row 3 Column 5])} AND {OptOne([Bingo Board Row 3 Column 6])} AND {OptOne([Bingo Board Row 3 Column 7])} AND {OptOne([Bingo Board Row 3 Column 8])} AND {OptOne([Bingo Board Row 3 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 3 Column 1])} AND {OptOne([Bingo Board Row 3 Column 2])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 3 Column 4])} AND {OptOne([Bingo Board Row 3 Column 5])} AND {OptOne([Bingo Board Row 3 Column 6])} AND {OptOne([Bingo Board Row 3 Column 7])} AND {OptOne([Bingo Board Row 3 Column 8])} AND {OptOne([Bingo Board Row 3 Column 9])}"
     },
     {
       "name": "Bingo Board Row 4",
@@ -31163,10 +30911,7 @@
         "Bingo Rows",
         "Bingo Row 4"
       ],
-      "requires": "{OptOne([Bingo Board Row 4 Column 1])} AND {OptOne([Bingo Board Row 4 Column 2])} AND {OptOne([Bingo Board Row 4 Column 3])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 4 Column 5])} AND {OptOne([Bingo Board Row 4 Column 6])} AND {OptOne([Bingo Board Row 4 Column 7])} AND {OptOne([Bingo Board Row 4 Column 8])} AND {OptOne([Bingo Board Row 4 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 4 Column 1])} AND {OptOne([Bingo Board Row 4 Column 2])} AND {OptOne([Bingo Board Row 4 Column 3])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 4 Column 5])} AND {OptOne([Bingo Board Row 4 Column 6])} AND {OptOne([Bingo Board Row 4 Column 7])} AND {OptOne([Bingo Board Row 4 Column 8])} AND {OptOne([Bingo Board Row 4 Column 9])}"
     },
     {
       "name": "Bingo Board Row 5",
@@ -31176,10 +30921,7 @@
         "Bingo Rows",
         "Bingo Row 5"
       ],
-      "requires": "{OptOne([Bingo Board Row 5 Column 1])} AND {OptOne([Bingo Board Row 5 Column 2])} AND {OptOne([Bingo Board Row 5 Column 3])} AND {OptOne([Bingo Board Row 5 Column 4])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 5 Column 6])} AND {OptOne([Bingo Board Row 5 Column 7])} AND {OptOne([Bingo Board Row 5 Column 8])} AND {OptOne([Bingo Board Row 5 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 5 Column 1])} AND {OptOne([Bingo Board Row 5 Column 2])} AND {OptOne([Bingo Board Row 5 Column 3])} AND {OptOne([Bingo Board Row 5 Column 4])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 5 Column 6])} AND {OptOne([Bingo Board Row 5 Column 7])} AND {OptOne([Bingo Board Row 5 Column 8])} AND {OptOne([Bingo Board Row 5 Column 9])}"
     },
     {
       "name": "Bingo Board Row 6",
@@ -31189,10 +30931,7 @@
         "Bingo Rows",
         "Bingo Row 6"
       ],
-      "requires": "{OptOne([Bingo Board Row 6 Column 1])} AND {OptOne([Bingo Board Row 6 Column 2])} AND {OptOne([Bingo Board Row 6 Column 3])} AND {OptOne([Bingo Board Row 6 Column 4])} AND {OptOne([Bingo Board Row 6 Column 5])} AND {OptOne([Bingo Board Row 6 Column 6])} AND {OptOne([Bingo Board Row 6 Column 7])} AND {OptOne([Bingo Board Row 6 Column 8])} AND {OptOne([Bingo Board Row 6 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 6 Column 1])} AND {OptOne([Bingo Board Row 6 Column 2])} AND {OptOne([Bingo Board Row 6 Column 3])} AND {OptOne([Bingo Board Row 6 Column 4])} AND {OptOne([Bingo Board Row 6 Column 5])} AND {OptOne([Bingo Board Row 6 Column 6])} AND {OptOne([Bingo Board Row 6 Column 7])} AND {OptOne([Bingo Board Row 6 Column 8])} AND {OptOne([Bingo Board Row 6 Column 9])}"
     },
     {
       "name": "Bingo Board Row 7",
@@ -31202,10 +30941,7 @@
         "Bingo Rows",
         "Bingo Row 7"
       ],
-      "requires": "{OptOne([Bingo Board Row 7 Column 1])} AND {OptOne([Bingo Board Row 7 Column 2])} AND {OptOne([Bingo Board Row 7 Column 3])} AND {OptOne([Bingo Board Row 7 Column 4])} AND {OptOne([Bingo Board Row 7 Column 5])} AND {OptOne([Bingo Board Row 7 Column 6])} AND {OptOne([Bingo Board Row 7 Column 7])} AND {OptOne([Bingo Board Row 7 Column 8])} AND {OptOne([Bingo Board Row 7 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 7 Column 1])} AND {OptOne([Bingo Board Row 7 Column 2])} AND {OptOne([Bingo Board Row 7 Column 3])} AND {OptOne([Bingo Board Row 7 Column 4])} AND {OptOne([Bingo Board Row 7 Column 5])} AND {OptOne([Bingo Board Row 7 Column 6])} AND {OptOne([Bingo Board Row 7 Column 7])} AND {OptOne([Bingo Board Row 7 Column 8])} AND {OptOne([Bingo Board Row 7 Column 9])}"
     },
     {
       "name": "Bingo Board Row 8",
@@ -31215,10 +30951,7 @@
         "Bingo Rows",
         "Bingo Row 8"
       ],
-      "requires": "{OptOne([Bingo Board Row 8 Column 1])} AND {OptOne([Bingo Board Row 8 Column 2])} AND {OptOne([Bingo Board Row 8 Column 3])} AND {OptOne([Bingo Board Row 8 Column 4])} AND {OptOne([Bingo Board Row 8 Column 5])} AND {OptOne([Bingo Board Row 8 Column 6])} AND {OptOne([Bingo Board Row 8 Column 7])} AND {OptOne([Bingo Board Row 8 Column 8])} AND {OptOne([Bingo Board Row 8 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 8 Column 1])} AND {OptOne([Bingo Board Row 8 Column 2])} AND {OptOne([Bingo Board Row 8 Column 3])} AND {OptOne([Bingo Board Row 8 Column 4])} AND {OptOne([Bingo Board Row 8 Column 5])} AND {OptOne([Bingo Board Row 8 Column 6])} AND {OptOne([Bingo Board Row 8 Column 7])} AND {OptOne([Bingo Board Row 8 Column 8])} AND {OptOne([Bingo Board Row 8 Column 9])}"
     },
     {
       "name": "Bingo Board Row 9",
@@ -31228,10 +30961,7 @@
         "Bingo Rows",
         "Bingo Row 9"
       ],
-      "requires": "{OptOne([Bingo Board Row 9 Column 1])} AND {OptOne([Bingo Board Row 9 Column 2])} AND {OptOne([Bingo Board Row 9 Column 3])} AND {OptOne([Bingo Board Row 9 Column 4])} AND {OptOne([Bingo Board Row 9 Column 5])} AND {OptOne([Bingo Board Row 9 Column 6])} AND {OptOne([Bingo Board Row 9 Column 7])} AND {OptOne([Bingo Board Row 9 Column 8])} AND {OptOne([Bingo Board Row 9 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 9 Column 1])} AND {OptOne([Bingo Board Row 9 Column 2])} AND {OptOne([Bingo Board Row 9 Column 3])} AND {OptOne([Bingo Board Row 9 Column 4])} AND {OptOne([Bingo Board Row 9 Column 5])} AND {OptOne([Bingo Board Row 9 Column 6])} AND {OptOne([Bingo Board Row 9 Column 7])} AND {OptOne([Bingo Board Row 9 Column 8])} AND {OptOne([Bingo Board Row 9 Column 9])}"
     },
     {
       "name": "Bingo Board Column 1",
@@ -31241,10 +30971,7 @@
         "Bingo Columns",
         "Bingo Column 1"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 1])} AND {OptOne([Bingo Board Row 2 Column 1])} AND {OptOne([Bingo Board Row 3 Column 1])} AND {OptOne([Bingo Board Row 4 Column 1])} AND {OptOne([Bingo Board Row 5 Column 1])} AND {OptOne([Bingo Board Row 6 Column 1])} AND {OptOne([Bingo Board Row 7 Column 1])} AND {OptOne([Bingo Board Row 8 Column 1])} AND {OptOne([Bingo Board Row 9 Column 1])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 1])} AND {OptOne([Bingo Board Row 2 Column 1])} AND {OptOne([Bingo Board Row 3 Column 1])} AND {OptOne([Bingo Board Row 4 Column 1])} AND {OptOne([Bingo Board Row 5 Column 1])} AND {OptOne([Bingo Board Row 6 Column 1])} AND {OptOne([Bingo Board Row 7 Column 1])} AND {OptOne([Bingo Board Row 8 Column 1])} AND {OptOne([Bingo Board Row 9 Column 1])}"
     },
     {
       "name": "Bingo Board Column 2",
@@ -31254,10 +30981,7 @@
         "Bingo Columns",
         "Bingo Column 2"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 2])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 3 Column 2])} AND {OptOne([Bingo Board Row 4 Column 2])} AND {OptOne([Bingo Board Row 5 Column 2])} AND {OptOne([Bingo Board Row 6 Column 2])} AND {OptOne([Bingo Board Row 7 Column 2])} AND {OptOne([Bingo Board Row 8 Column 2])} AND {OptOne([Bingo Board Row 9 Column 2])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 2])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 3 Column 2])} AND {OptOne([Bingo Board Row 4 Column 2])} AND {OptOne([Bingo Board Row 5 Column 2])} AND {OptOne([Bingo Board Row 6 Column 2])} AND {OptOne([Bingo Board Row 7 Column 2])} AND {OptOne([Bingo Board Row 8 Column 2])} AND {OptOne([Bingo Board Row 9 Column 2])}"
     },
     {
       "name": "Bingo Board Column 3",
@@ -31267,10 +30991,7 @@
         "Bingo Columns",
         "Bingo Column 3"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 3])} AND {OptOne([Bingo Board Row 2 Column 3])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 4 Column 3])} AND {OptOne([Bingo Board Row 5 Column 3])} AND {OptOne([Bingo Board Row 6 Column 3])} AND {OptOne([Bingo Board Row 7 Column 3])} AND {OptOne([Bingo Board Row 8 Column 3])} AND {OptOne([Bingo Board Row 9 Column 3])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 3])} AND {OptOne([Bingo Board Row 2 Column 3])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 4 Column 3])} AND {OptOne([Bingo Board Row 5 Column 3])} AND {OptOne([Bingo Board Row 6 Column 3])} AND {OptOne([Bingo Board Row 7 Column 3])} AND {OptOne([Bingo Board Row 8 Column 3])} AND {OptOne([Bingo Board Row 9 Column 3])}"
     },
     {
       "name": "Bingo Board Column 4",
@@ -31280,10 +31001,7 @@
         "Bingo Columns",
         "Bingo Column 4"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 4])} AND {OptOne([Bingo Board Row 2 Column 4])} AND {OptOne([Bingo Board Row 3 Column 4])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 5 Column 4])} AND {OptOne([Bingo Board Row 6 Column 4])} AND {OptOne([Bingo Board Row 7 Column 4])} AND {OptOne([Bingo Board Row 8 Column 4])} AND {OptOne([Bingo Board Row 9 Column 4])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 4])} AND {OptOne([Bingo Board Row 2 Column 4])} AND {OptOne([Bingo Board Row 3 Column 4])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 5 Column 4])} AND {OptOne([Bingo Board Row 6 Column 4])} AND {OptOne([Bingo Board Row 7 Column 4])} AND {OptOne([Bingo Board Row 8 Column 4])} AND {OptOne([Bingo Board Row 9 Column 4])}"
     },
     {
       "name": "Bingo Board Column 5",
@@ -31293,10 +31011,7 @@
         "Bingo Columns",
         "Bingo Column 5"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 5])} AND {OptOne([Bingo Board Row 2 Column 5])} AND {OptOne([Bingo Board Row 3 Column 5])} AND {OptOne([Bingo Board Row 4 Column 5])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 6 Column 5])} AND {OptOne([Bingo Board Row 7 Column 5])} AND {OptOne([Bingo Board Row 8 Column 5])} AND {OptOne([Bingo Board Row 9 Column 5])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 5])} AND {OptOne([Bingo Board Row 2 Column 5])} AND {OptOne([Bingo Board Row 3 Column 5])} AND {OptOne([Bingo Board Row 4 Column 5])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 6 Column 5])} AND {OptOne([Bingo Board Row 7 Column 5])} AND {OptOne([Bingo Board Row 8 Column 5])} AND {OptOne([Bingo Board Row 9 Column 5])}"
     },
     {
       "name": "Bingo Board Column 6",
@@ -31306,10 +31021,7 @@
         "Bingo Columns",
         "Bingo Column 6"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 6])} AND {OptOne([Bingo Board Row 2 Column 6])} AND {OptOne([Bingo Board Row 3 Column 6])} AND {OptOne([Bingo Board Row 4 Column 6])} AND {OptOne([Bingo Board Row 5 Column 6])} AND {OptOne([Bingo Board Row 6 Column 6])} AND {OptOne([Bingo Board Row 7 Column 6])} AND {OptOne([Bingo Board Row 8 Column 6])} AND {OptOne([Bingo Board Row 9 Column 6])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 6])} AND {OptOne([Bingo Board Row 2 Column 6])} AND {OptOne([Bingo Board Row 3 Column 6])} AND {OptOne([Bingo Board Row 4 Column 6])} AND {OptOne([Bingo Board Row 5 Column 6])} AND {OptOne([Bingo Board Row 6 Column 6])} AND {OptOne([Bingo Board Row 7 Column 6])} AND {OptOne([Bingo Board Row 8 Column 6])} AND {OptOne([Bingo Board Row 9 Column 6])}"
     },
     {
       "name": "Bingo Board Column 7",
@@ -31319,10 +31031,7 @@
         "Bingo Columns",
         "Bingo Column 7"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 7])} AND {OptOne([Bingo Board Row 2 Column 7])} AND {OptOne([Bingo Board Row 3 Column 7])} AND {OptOne([Bingo Board Row 4 Column 7])} AND {OptOne([Bingo Board Row 5 Column 7])} AND {OptOne([Bingo Board Row 6 Column 7])} AND {OptOne([Bingo Board Row 7 Column 7])} AND {OptOne([Bingo Board Row 8 Column 7])} AND {OptOne([Bingo Board Row 9 Column 7])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 7])} AND {OptOne([Bingo Board Row 2 Column 7])} AND {OptOne([Bingo Board Row 3 Column 7])} AND {OptOne([Bingo Board Row 4 Column 7])} AND {OptOne([Bingo Board Row 5 Column 7])} AND {OptOne([Bingo Board Row 6 Column 7])} AND {OptOne([Bingo Board Row 7 Column 7])} AND {OptOne([Bingo Board Row 8 Column 7])} AND {OptOne([Bingo Board Row 9 Column 7])}"
     },
     {
       "name": "Bingo Board Column 8",
@@ -31332,10 +31041,7 @@
         "Bingo Columns",
         "Bingo Column 8"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 8])} AND {OptOne([Bingo Board Row 2 Column 8])} AND {OptOne([Bingo Board Row 3 Column 8])} AND {OptOne([Bingo Board Row 4 Column 8])} AND {OptOne([Bingo Board Row 5 Column 8])} AND {OptOne([Bingo Board Row 6 Column 8])} AND {OptOne([Bingo Board Row 7 Column 8])} AND {OptOne([Bingo Board Row 8 Column 8])} AND {OptOne([Bingo Board Row 9 Column 8])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 8])} AND {OptOne([Bingo Board Row 2 Column 8])} AND {OptOne([Bingo Board Row 3 Column 8])} AND {OptOne([Bingo Board Row 4 Column 8])} AND {OptOne([Bingo Board Row 5 Column 8])} AND {OptOne([Bingo Board Row 6 Column 8])} AND {OptOne([Bingo Board Row 7 Column 8])} AND {OptOne([Bingo Board Row 8 Column 8])} AND {OptOne([Bingo Board Row 9 Column 8])}"
     },
     {
       "name": "Bingo Board Column 9",
@@ -31345,10 +31051,7 @@
         "Bingo Columns",
         "Bingo Column 9"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 9])} AND {OptOne([Bingo Board Row 2 Column 9])} AND {OptOne([Bingo Board Row 3 Column 9])} AND {OptOne([Bingo Board Row 4 Column 9])} AND {OptOne([Bingo Board Row 5 Column 9])} AND {OptOne([Bingo Board Row 6 Column 9])} AND {OptOne([Bingo Board Row 7 Column 9])} AND {OptOne([Bingo Board Row 8 Column 9])} AND {OptOne([Bingo Board Row 9 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 9])} AND {OptOne([Bingo Board Row 2 Column 9])} AND {OptOne([Bingo Board Row 3 Column 9])} AND {OptOne([Bingo Board Row 4 Column 9])} AND {OptOne([Bingo Board Row 5 Column 9])} AND {OptOne([Bingo Board Row 6 Column 9])} AND {OptOne([Bingo Board Row 7 Column 9])} AND {OptOne([Bingo Board Row 8 Column 9])} AND {OptOne([Bingo Board Row 9 Column 9])}"
     },
     {
       "name": "Bingo Board First Diagonal",
@@ -31357,10 +31060,7 @@
         "Bingo",
         "Bingo Diagonals"
       ],
-      "requires": "{OptOne([Bingo Board Row 1 Column 1])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 6 Column 6])} AND {OptOne([Bingo Board Row 7 Column 7])} AND {OptOne([Bingo Board Row 8 Column 8])} AND {OptOne([Bingo Board Row 9 Column 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "{OptOne([Bingo Board Row 1 Column 1])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 6 Column 6])} AND {OptOne([Bingo Board Row 7 Column 7])} AND {OptOne([Bingo Board Row 8 Column 8])} AND {OptOne([Bingo Board Row 9 Column 9])}"
     },
     {
       "name": "Bingo Board Second Diagonal",
@@ -31369,10 +31069,7 @@
         "Bingo",
         "Bingo Diagonals"
       ],
-      "requires": "({YamlCompare(bingo_size == 3)} AND {OptOne([Bingo Board Row 1 Column 3])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 3 Column 1])}) OR ({YamlCompare(bingo_size == 5)} AND {OptOne([Bingo Board Row 1 Column 5])} AND {OptOne([Bingo Board Row 2 Column 4])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 4 Column 2])} AND {OptOne([Bingo Board Row 5 Column 1])}) OR ({YamlCompare(bingo_size == 7)} AND {OptOne([Bingo Board Row 1 Column 7])} AND {OptOne([Bingo Board Row 2 Column 6])} AND {OptOne([Bingo Board Row 3 Column 5])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 5 Column 3])} AND {OptOne([Bingo Board Row 6 Column 2])} AND {OptOne([Bingo Board Row 7 Column 1])}) OR ({YamlCompare(bingo_size == 9)} AND {OptOne([Bingo Board Row 1 Column 9])} AND {OptOne([Bingo Board Row 2 Column 8])} AND {OptOne([Bingo Board Row 3 Column 7])} AND {OptOne([Bingo Board Row 4 Column 6])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 6 Column 4])} AND {OptOne([Bingo Board Row 7 Column 3])} AND {OptOne([Bingo Board Row 8 Column 2])} AND {OptOne([Bingo Board Row 9 Column 1])})",
-      "dont_place_item_category": [
-        "Traps"
-      ]
+      "requires": "({YamlCompare(bingo_size == 3)} AND {OptOne([Bingo Board Row 1 Column 3])} AND {OptOne([Bingo Board Row 2 Column 2])} AND {OptOne([Bingo Board Row 3 Column 1])}) OR ({YamlCompare(bingo_size == 5)} AND {OptOne([Bingo Board Row 1 Column 5])} AND {OptOne([Bingo Board Row 2 Column 4])} AND {OptOne([Bingo Board Row 3 Column 3])} AND {OptOne([Bingo Board Row 4 Column 2])} AND {OptOne([Bingo Board Row 5 Column 1])}) OR ({YamlCompare(bingo_size == 7)} AND {OptOne([Bingo Board Row 1 Column 7])} AND {OptOne([Bingo Board Row 2 Column 6])} AND {OptOne([Bingo Board Row 3 Column 5])} AND {OptOne([Bingo Board Row 4 Column 4])} AND {OptOne([Bingo Board Row 5 Column 3])} AND {OptOne([Bingo Board Row 6 Column 2])} AND {OptOne([Bingo Board Row 7 Column 1])}) OR ({YamlCompare(bingo_size == 9)} AND {OptOne([Bingo Board Row 1 Column 9])} AND {OptOne([Bingo Board Row 2 Column 8])} AND {OptOne([Bingo Board Row 3 Column 7])} AND {OptOne([Bingo Board Row 4 Column 6])} AND {OptOne([Bingo Board Row 5 Column 5])} AND {OptOne([Bingo Board Row 6 Column 4])} AND {OptOne([Bingo Board Row 7 Column 3])} AND {OptOne([Bingo Board Row 8 Column 2])} AND {OptOne([Bingo Board Row 9 Column 1])})"
     },
     {
       "name": "Bingo Board Complete",
@@ -31381,10 +31078,133 @@
         "Bingo",
         "Bingo Complete"
       ],
-      "requires": "{OptOne([Bingo Board Row 1])} AND {OptOne([Bingo Board Row 2])} AND {OptOne([Bingo Board Row 3])} AND {OptOne([Bingo Board Row 4])} AND {OptOne([Bingo Board Row 5])} AND {OptOne([Bingo Board Row 6])} AND {OptOne([Bingo Board Row 7])} AND {OptOne([Bingo Board Row 8])} AND {OptOne([Bingo Board Row 9])}",
-      "dont_place_item_category": [
-        "Traps"
-      ]
-    }
+      "requires": "{OptOne([Bingo Board Row 1])} AND {OptOne([Bingo Board Row 2])} AND {OptOne([Bingo Board Row 3])} AND {OptOne([Bingo Board Row 4])} AND {OptOne([Bingo Board Row 5])} AND {OptOne([Bingo Board Row 6])} AND {OptOne([Bingo Board Row 7])} AND {OptOne([Bingo Board Row 8])} AND {OptOne([Bingo Board Row 9])}"
+    },
+    { "name": "Find a 0-Star or Higher Dagger", "category": ["Item Rarities", "Item Rarity - Dagger"], "progression": true },
+    { "name": "Find a 1-Star or Higher Dagger", "category": ["Item Rarities", "Item Rarity - Dagger"], "progression": true, "requires": "|Dagger Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Dagger", "category": ["Item Rarities", "Item Rarity - Dagger"], "progression": true, "requires": "|Dagger Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Dagger", "category": ["Item Rarities", "Item Rarity - Dagger"], "progression": true, "requires": "|Dagger Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Dagger", "category": ["Item Rarities", "Item Rarity - Dagger"], "progression": true, "requires": "|Dagger Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Dagger", "category": ["Item Rarities", "Item Rarity - Dagger"], "progression": true, "requires": "|Dagger Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Longsword", "category": ["Item Rarities", "Item Rarity - Longsword", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Longsword", "category": ["Item Rarities", "Item Rarity - Longsword", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Longsword Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Longsword", "category": ["Item Rarities", "Item Rarity - Longsword", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Longsword Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Longsword", "category": ["Item Rarities", "Item Rarity - Longsword", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Longsword Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Longsword", "category": ["Item Rarities", "Item Rarity - Longsword", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Longsword Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Longsword", "category": ["Item Rarities", "Item Rarity - Longsword", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Longsword Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Shield", "category": ["Item Rarities", "Item Rarity - Shield", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Shield", "category": ["Item Rarities", "Item Rarity - Shield", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Shield Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Shield", "category": ["Item Rarities", "Item Rarity - Shield", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Shield Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Shield", "category": ["Item Rarities", "Item Rarity - Shield", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Shield Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Shield", "category": ["Item Rarities", "Item Rarity - Shield", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Shield Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Shield", "category": ["Item Rarities", "Item Rarity - Shield", "Paladin"], "progression": true, "requires": "|[Paladin Unlocked]| AND |Shield Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Greatsword", "category": ["Item Rarities", "Item Rarity - Greatsword", "Mercenary"], "progression": true, "requires": "|[Mercenary Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Greatsword", "category": ["Item Rarities", "Item Rarity - Greatsword", "Mercenary"], "progression": true, "requires": "|[Mercenary Unlocked]| AND |Greatsword Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Greatsword", "category": ["Item Rarities", "Item Rarity - Greatsword", "Mercenary"], "progression": true, "requires": "|[Mercenary Unlocked]| AND |Greatsword Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Greatsword", "category": ["Item Rarities", "Item Rarity - Greatsword", "Mercenary"], "progression": true, "requires": "|[Mercenary Unlocked]| AND |Greatsword Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Greatsword", "category": ["Item Rarities", "Item Rarity - Greatsword", "Mercenary"], "progression": true, "requires": "|[Mercenary Unlocked]| AND |Greatsword Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Greatsword", "category": ["Item Rarities", "Item Rarity - Greatsword", "Mercenary"], "progression": true, "requires": "|[Mercenary Unlocked]| AND |Greatsword Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Bow", "category": ["Item Rarities", "Item Rarity - Bow", "Hunter"], "progression": true, "requires": "|[Hunter Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Bow", "category": ["Item Rarities", "Item Rarity - Bow", "Hunter"], "progression": true, "requires": "|[Hunter Unlocked]| AND |Bow Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Bow", "category": ["Item Rarities", "Item Rarity - Bow", "Hunter"], "progression": true, "requires": "|[Hunter Unlocked]| AND |Bow Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Bow", "category": ["Item Rarities", "Item Rarity - Bow", "Hunter"], "progression": true, "requires": "|[Hunter Unlocked]| AND |Bow Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Bow", "category": ["Item Rarities", "Item Rarity - Bow", "Hunter"], "progression": true, "requires": "|[Hunter Unlocked]| AND |Bow Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Bow", "category": ["Item Rarities", "Item Rarity - Bow", "Hunter"], "progression": true, "requires": "|[Hunter Unlocked]| AND |Bow Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Wand", "category": ["Item Rarities", "Item Rarity - Wand", "Magician"], "progression": true, "requires": "|[Magician Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Wand", "category": ["Item Rarities", "Item Rarity - Wand", "Magician"], "progression": true, "requires": "|[Magician Unlocked]| AND |Wand Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Wand", "category": ["Item Rarities", "Item Rarity - Wand", "Magician"], "progression": true, "requires": "|[Magician Unlocked]| AND |Wand Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Wand", "category": ["Item Rarities", "Item Rarity - Wand", "Magician"], "progression": true, "requires": "|[Magician Unlocked]| AND |Wand Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Wand", "category": ["Item Rarities", "Item Rarity - Wand", "Magician"], "progression": true, "requires": "|[Magician Unlocked]| AND |Wand Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Wand", "category": ["Item Rarities", "Item Rarity - Wand", "Magician"], "progression": true, "requires": "|[Magician Unlocked]| AND |Wand Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Pickaxe", "category": ["Item Rarities", "Item Rarity - Pickaxe", "Miner"], "progression": true, "requires": "|[Miner Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Pickaxe", "category": ["Item Rarities", "Item Rarity - Pickaxe", "Miner"], "progression": true, "requires": "|[Miner Unlocked]| AND |Pickaxe Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Pickaxe", "category": ["Item Rarities", "Item Rarity - Pickaxe", "Miner"], "progression": true, "requires": "|[Miner Unlocked]| AND |Pickaxe Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Pickaxe", "category": ["Item Rarities", "Item Rarity - Pickaxe", "Miner"], "progression": true, "requires": "|[Miner Unlocked]| AND |Pickaxe Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Pickaxe", "category": ["Item Rarities", "Item Rarity - Pickaxe", "Miner"], "progression": true, "requires": "|[Miner Unlocked]| AND |Pickaxe Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Pickaxe", "category": ["Item Rarities", "Item Rarity - Pickaxe", "Miner"], "progression": true, "requires": "|[Miner Unlocked]| AND |Pickaxe Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Axe", "category": ["Item Rarities", "Item Rarity - Axe", "Woodcutter"], "progression": true, "requires": "|[Woodcutter Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Axe", "category": ["Item Rarities", "Item Rarity - Axe", "Woodcutter"], "progression": true, "requires": "|[Woodcutter Unlocked]| AND |Axe Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Axe", "category": ["Item Rarities", "Item Rarity - Axe", "Woodcutter"], "progression": true, "requires": "|[Woodcutter Unlocked]| AND |Axe Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Axe", "category": ["Item Rarities", "Item Rarity - Axe", "Woodcutter"], "progression": true, "requires": "|[Woodcutter Unlocked]| AND |Axe Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Axe", "category": ["Item Rarities", "Item Rarity - Axe", "Woodcutter"], "progression": true, "requires": "|[Woodcutter Unlocked]| AND |Axe Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Axe", "category": ["Item Rarities", "Item Rarity - Axe", "Woodcutter"], "progression": true, "requires": "|[Woodcutter Unlocked]| AND |Axe Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Fishing Rod", "category": ["Item Rarities", "Item Rarity - Fishing Rod", "Angler"], "progression": true, "requires": "|[Angler Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Fishing Rod", "category": ["Item Rarities", "Item Rarity - Fishing Rod", "Angler"], "progression": true, "requires": "|[Angler Unlocked]| AND |Fishing Rod Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Fishing Rod", "category": ["Item Rarities", "Item Rarity - Fishing Rod", "Angler"], "progression": true, "requires": "|[Angler Unlocked]| AND |Fishing Rod Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Fishing Rod", "category": ["Item Rarities", "Item Rarity - Fishing Rod", "Angler"], "progression": true, "requires": "|[Angler Unlocked]| AND |Fishing Rod Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Fishing Rod", "category": ["Item Rarities", "Item Rarity - Fishing Rod", "Angler"], "progression": true, "requires": "|[Angler Unlocked]| AND |Fishing Rod Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Fishing Rod", "category": ["Item Rarities", "Item Rarity - Fishing Rod", "Angler"], "progression": true, "requires": "|[Angler Unlocked]| AND |Fishing Rod Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Frying Pan", "category": ["Item Rarities", "Item Rarity - Frying Pan", "Cook"], "progression": true, "requires": "|[Cook Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Frying Pan", "category": ["Item Rarities", "Item Rarity - Frying Pan", "Cook"], "progression": true, "requires": "|[Cook Unlocked]| AND |Frying Pan Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Frying Pan", "category": ["Item Rarities", "Item Rarity - Frying Pan", "Cook"], "progression": true, "requires": "|[Cook Unlocked]| AND |Frying Pan Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Frying Pan", "category": ["Item Rarities", "Item Rarity - Frying Pan", "Cook"], "progression": true, "requires": "|[Cook Unlocked]| AND |Frying Pan Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Frying Pan", "category": ["Item Rarities", "Item Rarity - Frying Pan", "Cook"], "progression": true, "requires": "|[Cook Unlocked]| AND |Frying Pan Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Frying Pan", "category": ["Item Rarities", "Item Rarity - Frying Pan", "Cook"], "progression": true, "requires": "|[Cook Unlocked]| AND |Frying Pan Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Hammer", "category": ["Item Rarities", "Item Rarity - Hammer", "Blacksmith"], "progression": true, "requires": "|[Blacksmith Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Hammer", "category": ["Item Rarities", "Item Rarity - Hammer", "Blacksmith"], "progression": true, "requires": "|[Blacksmith Unlocked]| AND |Hammer Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Hammer", "category": ["Item Rarities", "Item Rarity - Hammer", "Blacksmith"], "progression": true, "requires": "|[Blacksmith Unlocked]| AND |Hammer Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Hammer", "category": ["Item Rarities", "Item Rarity - Hammer", "Blacksmith"], "progression": true, "requires": "|[Blacksmith Unlocked]| AND |Hammer Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Hammer", "category": ["Item Rarities", "Item Rarity - Hammer", "Blacksmith"], "progression": true, "requires": "|[Blacksmith Unlocked]| AND |Hammer Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Hammer", "category": ["Item Rarities", "Item Rarity - Hammer", "Blacksmith"], "progression": true, "requires": "|[Blacksmith Unlocked]| AND |Hammer Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Saw", "category": ["Item Rarities", "Item Rarity - Saw", "Carpenter"], "progression": true, "requires": "|[Carpenter Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Saw", "category": ["Item Rarities", "Item Rarity - Saw", "Carpenter"], "progression": true, "requires": "|[Carpenter Unlocked]| AND |Saw Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Saw", "category": ["Item Rarities", "Item Rarity - Saw", "Carpenter"], "progression": true, "requires": "|[Carpenter Unlocked]| AND |Saw Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Saw", "category": ["Item Rarities", "Item Rarity - Saw", "Carpenter"], "progression": true, "requires": "|[Carpenter Unlocked]| AND |Saw Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Saw", "category": ["Item Rarities", "Item Rarity - Saw", "Carpenter"], "progression": true, "requires": "|[Carpenter Unlocked]| AND |Saw Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Saw", "category": ["Item Rarities", "Item Rarity - Saw", "Carpenter"], "progression": true, "requires": "|[Carpenter Unlocked]| AND |Saw Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Needle", "category": ["Item Rarities", "Item Rarity - Needle", "Tailor"], "progression": true, "requires": "|[Tailor Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Needle", "category": ["Item Rarities", "Item Rarity - Needle", "Tailor"], "progression": true, "requires": "|[Tailor Unlocked]| AND |Needle Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Needle", "category": ["Item Rarities", "Item Rarity - Needle", "Tailor"], "progression": true, "requires": "|[Tailor Unlocked]| AND |Needle Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Needle", "category": ["Item Rarities", "Item Rarity - Needle", "Tailor"], "progression": true, "requires": "|[Tailor Unlocked]| AND |Needle Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Needle", "category": ["Item Rarities", "Item Rarity - Needle", "Tailor"], "progression": true, "requires": "|[Tailor Unlocked]| AND |Needle Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Needle", "category": ["Item Rarities", "Item Rarity - Needle", "Tailor"], "progression": true, "requires": "|[Tailor Unlocked]| AND |Needle Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Flask", "category": ["Item Rarities", "Item Rarity - Flask", "Alchemist"], "progression": true, "requires": "|[Alchemist Unlocked]|" },
+    { "name": "Find a 1-Star or Higher Flask", "category": ["Item Rarities", "Item Rarity - Flask", "Alchemist"], "progression": true, "requires": "|[Alchemist Unlocked]| AND |Flask Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Flask", "category": ["Item Rarities", "Item Rarity - Flask", "Alchemist"], "progression": true, "requires": "|[Alchemist Unlocked]| AND |Flask Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Flask", "category": ["Item Rarities", "Item Rarity - Flask", "Alchemist"], "progression": true, "requires": "|[Alchemist Unlocked]| AND |Flask Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Flask", "category": ["Item Rarities", "Item Rarity - Flask", "Alchemist"], "progression": true, "requires": "|[Alchemist Unlocked]| AND |Flask Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Flask", "category": ["Item Rarities", "Item Rarity - Flask", "Alchemist"], "progression": true, "requires": "|[Alchemist Unlocked]| AND |Flask Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Head Armor", "category": ["Item Rarities", "Item Rarity - Head Armor"], "progression": true },
+    { "name": "Find a 1-Star or Higher Head Armor", "category": ["Item Rarities", "Item Rarity - Head Armor"], "progression": true, "requires": "|Head Armor Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Head Armor", "category": ["Item Rarities", "Item Rarity - Head Armor"], "progression": true, "requires": "|Head Armor Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Head Armor", "category": ["Item Rarities", "Item Rarity - Head Armor"], "progression": true, "requires": "|Head Armor Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Head Armor", "category": ["Item Rarities", "Item Rarity - Head Armor"], "progression": true, "requires": "|Head Armor Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Head Armor", "category": ["Item Rarities", "Item Rarity - Head Armor"], "progression": true, "requires": "|Head Armor Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Body Armor", "category": ["Item Rarities", "Item Rarity - Body Armor"], "progression": true },
+    { "name": "Find a 1-Star or Higher Body Armor", "category": ["Item Rarities", "Item Rarity - Body Armor"], "progression": true, "requires": "|Body Armor Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Body Armor", "category": ["Item Rarities", "Item Rarity - Body Armor"], "progression": true, "requires": "|Body Armor Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Body Armor", "category": ["Item Rarities", "Item Rarity - Body Armor"], "progression": true, "requires": "|Body Armor Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Body Armor", "category": ["Item Rarities", "Item Rarity - Body Armor"], "progression": true, "requires": "|Body Armor Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Body Armor", "category": ["Item Rarities", "Item Rarity - Body Armor"], "progression": true, "requires": "|Body Armor Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Leg Armor", "category": ["Item Rarities", "Item Rarity - Leg Armor"], "progression": true },
+    { "name": "Find a 1-Star or Higher Leg Armor", "category": ["Item Rarities", "Item Rarity - Leg Armor"], "progression": true, "requires": "|Leg Armor Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Leg Armor", "category": ["Item Rarities", "Item Rarity - Leg Armor"], "progression": true, "requires": "|Leg Armor Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Leg Armor", "category": ["Item Rarities", "Item Rarity - Leg Armor"], "progression": true, "requires": "|Leg Armor Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Leg Armor", "category": ["Item Rarities", "Item Rarity - Leg Armor"], "progression": true, "requires": "|Leg Armor Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Leg Armor", "category": ["Item Rarities", "Item Rarity - Leg Armor"], "progression": true, "requires": "|Leg Armor Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Gloves", "category": ["Item Rarities", "Item Rarity - Gloves"], "progression": true },
+    { "name": "Find a 1-Star or Higher Gloves", "category": ["Item Rarities", "Item Rarity - Gloves"], "progression": true, "requires": "|Gloves Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Gloves", "category": ["Item Rarities", "Item Rarity - Gloves"], "progression": true, "requires": "|Gloves Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Gloves", "category": ["Item Rarities", "Item Rarity - Gloves"], "progression": true, "requires": "|Gloves Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Gloves", "category": ["Item Rarities", "Item Rarity - Gloves"], "progression": true, "requires": "|Gloves Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Gloves", "category": ["Item Rarities", "Item Rarity - Gloves"], "progression": true, "requires": "|Gloves Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Footwear", "category": ["Item Rarities", "Item Rarity - Footwear"], "progression": true },
+    { "name": "Find a 1-Star or Higher Footwear", "category": ["Item Rarities", "Item Rarity - Footwear"], "progression": true, "requires": "|Footwear Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Footwear", "category": ["Item Rarities", "Item Rarity - Footwear"], "progression": true, "requires": "|Footwear Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Footwear", "category": ["Item Rarities", "Item Rarity - Footwear"], "progression": true, "requires": "|Footwear Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Footwear", "category": ["Item Rarities", "Item Rarity - Footwear"], "progression": true, "requires": "|Footwear Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Footwear", "category": ["Item Rarities", "Item Rarity - Footwear"], "progression": true, "requires": "|Footwear Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Accessory", "category": ["Item Rarities", "Item Rarity - Accessory"], "progression": true },
+    { "name": "Find a 1-Star or Higher Accessory", "category": ["Item Rarities", "Item Rarity - Accessory"], "progression": true, "requires": "|Accessory Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Accessory", "category": ["Item Rarities", "Item Rarity - Accessory"], "progression": true, "requires": "|Accessory Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Accessory", "category": ["Item Rarities", "Item Rarity - Accessory"], "progression": true, "requires": "|Accessory Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Accessory", "category": ["Item Rarities", "Item Rarity - Accessory"], "progression": true, "requires": "|Accessory Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Accessory", "category": ["Item Rarities", "Item Rarity - Accessory"], "progression": true, "requires": "|Accessory Rarity:5| AND |[Chapter 7]|" },
+    { "name": "Find a 0-Star or Higher Consumable", "category": ["Item Rarities", "Item Rarity - Consumable"], "progression": true },
+    { "name": "Find a 1-Star or Higher Consumable", "category": ["Item Rarities", "Item Rarity - Consumable"], "progression": true, "requires": "|Consumable Rarity:1| AND |[Chapter 1]|" },
+    { "name": "Find a 2-Star or Higher Consumable", "category": ["Item Rarities", "Item Rarity - Consumable"], "progression": true, "requires": "|Consumable Rarity:2| AND |[Chapter 3]|" },
+    { "name": "Find a 3-Star or Higher Consumable", "category": ["Item Rarities", "Item Rarity - Consumable"], "progression": true, "requires": "|Consumable Rarity:3| AND |[Chapter 5]|" },
+    { "name": "Find a 4-Star or Higher Consumable", "category": ["Item Rarities", "Item Rarity - Consumable"], "progression": true, "requires": "|Consumable Rarity:4| AND |[Chapter 7]|" },
+    { "name": "Find a 5-Star Consumable", "category": ["Item Rarities", "Item Rarity - Consumable"], "progression": true, "requires": "|Consumable Rarity:5| AND |[Chapter 7]|" }
   ]
 }

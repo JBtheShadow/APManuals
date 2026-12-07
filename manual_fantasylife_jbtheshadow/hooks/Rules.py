@@ -23,10 +23,31 @@ def format_for_rb(result: str | bool) -> str:
         return result
 
 
-prog_level_cap = {0: 5, 1: 10, 2: 15, 3: 20, 4: 25, 5: 30, 6: 35, 7: 99, 8: 150, 9: 200}
+def chapter_required_for_level(level: int) -> int:
+    if level <= 5:
+        return 0 
+    if level <= 10:
+        return 1
+    if level <= 15:
+        return 2
+    if level <= 20:
+        return 3
+    if level <= 25:
+        return 4
+    if level <= 30:
+        return 5
+    if level <= 35:
+        return 6
+    if level <= 99:
+        return 7
+    if level <= 150:
+        return 8
+    return 9
+
+
 def has_level(world: World, level: str) -> str | bool:
     int_level = int(level.strip())
-    chapter_req = next(ch for ch in range(0, 10) if prog_level_cap[ch] >= int_level)
+    chapter_req = chapter_required_for_level(int_level)
 
     if not world.options.include_levels.value:
         return True if not chapter_req else f"|[Chapter {chapter_req}]|"
@@ -43,10 +64,31 @@ def has_levelRule(world: World, level: str) -> str:
     return format_for_rb(value)
 
 
-prog_skill_cap = {0: 2, 1: 3, 2: 5, 3: 7, 4: 9, 5: 11, 6: 13, 7: 15, 8: 17, 9: 20}
+def chapter_required_for_skill_level(level: int) -> int:
+    if level <= 2:
+        return 0
+    if level <= 3:
+        return 1
+    if level <= 5:
+        return 2
+    if level <= 7:
+        return 3
+    if level <= 9:
+        return 4
+    if level <= 11:
+        return 5
+    if level <= 13:
+        return 6
+    if level <= 15:
+        return 7
+    if level <= 17:
+        return 8
+    return 9
+
+
 def has_skill(world: World, skill: str, level: str, life: str) -> str | bool:
     int_level = int(level.strip())
-    chapter_req = next(ch for ch in range(0, 10) if prog_skill_cap[ch] >= int_level)
+    chapter_req = chapter_required_for_skill_level(int_level)
 
     if not world.options.include_skills.value:
         return True if not chapter_req else f"|[Chapter {chapter_req}]|"
@@ -68,10 +110,25 @@ def has_skillRule(world: World, skill: str, level: str, life: str) -> str:
     return format_for_rb(value)
 
 
-prog_rarity_cap = {0: -1, 1: 1, 2: 2, 3: 3, 4: 3, 5: 4, 6: 4, 7: 5, 8: 5, 9: 5}
+def chapter_required_for_rarity(rarity: int) -> int:
+    if rarity <= 0:
+        return 0
+    if rarity <= 1:
+        return 1
+    if rarity <= 2:
+        return 2
+    if rarity <= 3:
+        return 3
+    if rarity <= 4:
+        return 5
+    if rarity <= 5:
+        return 7
+    return 0
+
+
 def has_rarity(world: World, item: str, rarity: str, life: str) -> str | bool:
     int_rarity = int(rarity.strip())
-    chapter_req = next(ch for ch in range(0, 10) if prog_rarity_cap[ch] >= int_rarity)
+    chapter_req = chapter_required_for_rarity(int_rarity)
 
     if not world.options.include_rarities:
         return True if not chapter_req else f"|[Chapter {chapter_req}]|"
@@ -258,16 +315,30 @@ if use_rulebuilder:
             return And(*rules).resolve(world)
 
 
-prog_license_cap = {0: 1, 1: 2, 2: 2, 3: 3, 4: 3, 5: 4, 6: 4, 7: 5, 8: 8, 9: 8}
+def chapter_required_for_rank_name(rank_name: str) -> int:
+    if rank_name in ("Novice", "Fledgling"):
+        return 0
+    if rank_name == "Apprentice":
+        return 1
+    if rank_name == "Adept":
+        return 3
+    if rank_name == "Expert":
+        return 5
+    if rank_name in ("Master", "Hero", "Legend"):
+        return 7
+    if rank_name in ("Demi-Creator", "Creator"):
+        return 8
+    return 0
+
+
 def has_any_license(world: World, rank_name: str) -> str | bool:
     from .Data import rank_names
     from ..Rules import ItemValue
 
     available_lives = world.strict_life_ids
 
-    rank = rank_name
-    requirement = rank_names.index(rank)
-    chapter_req = next(ch for ch in range(0, 10) if prog_license_cap[ch] >= requirement)
+    requirement = rank_names.index(rank_name)
+    chapter_req = chapter_required_for_rank_name(rank_name)
 
     include_licenses = world.options.include_licenses.value
     if not include_licenses:
@@ -293,7 +364,7 @@ def has_license(world: World, rank_and_life: str) -> str | bool:
     life = parts[1]
     rank = parts[0]
     requirement = rank_names.index(rank)
-    chapter_req = next(ch for ch in range(0, 10) if prog_license_cap[ch] >= requirement)
+    chapter_req = chapter_required_for_rank_name(rank)
 
     include_licenses = world.options.include_licenses.value
     if not include_licenses:
@@ -309,7 +380,6 @@ def has_licenseRule(world: World, rank_and_life: str) -> str:
 
 def has_optional_license(world: World, rank_and_life: str) -> str:
     from .Data import rank_names
-    from ..Rules import ItemValue
 
     parts = rank_and_life.split()
     if len(parts) != 2:
@@ -318,7 +388,7 @@ def has_optional_license(world: World, rank_and_life: str) -> str:
     life = parts[1]
     rank = parts[0]
     requirement = rank_names.index(rank)
-    chapter_req = next(ch for ch in range(0, 10) if prog_license_cap[ch] >= requirement)
+    chapter_req = chapter_required_for_rank_name(rank)
 
     include_licenses = world.options.include_licenses.value
     if not include_licenses or life not in world.available_lives:
