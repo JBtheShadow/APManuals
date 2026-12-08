@@ -1,242 +1,500 @@
-from typing import Optional
+from typing import Optional, TYPE_CHECKING
 from worlds.AutoWorld import World
 from ..Helpers import clamp, get_items_with_value, get_option_value, is_option_enabled
+from ..Game import game_name
 from BaseClasses import MultiWorld, CollectionState
 
-from .Data import Life, Rank
+from dataclasses import dataclass
+from Utils import version_tuple
+use_rulebuilder = version_tuple >= (0, 6, 7)
 
 import re
 
-
-# Sometimes you have a requirement that is just too messy or repetitive to write out with boolean logic.
-# Define a function here, and you can use it in a requires string with {function_name()}.
-def overfishedAnywhere(world: World, state: CollectionState, player: int):
-    """Has the player collected all fish from any fishing log?"""
-    for cat, items in world.item_name_groups:
-        if cat.endswith("Fishing Log") and state.has_all(items, player):
-            return True
-    return False
+if TYPE_CHECKING:
+    from .. import ManualWorld
 
 
-# You can also pass an argument to your function, like {function_name(15)}
-# Note that all arguments are strings, so you'll need to convert them to ints if you want to do math.
-def anyClassLevel(state: CollectionState, player: int, level: str):
-    """Has the player reached the given level in any class?"""
-    for item in [
-        "Figher Level",
-        "Black Belt Level",
-        "Thief Level",
-        "Red Mage Level",
-        "White Mage Level",
-        "Black Mage Level",
-    ]:
-        if state.count(item, player) >= int(level):
-            return True
-    return False
-
-
-# You can also return a string from your function, and it will be evaluated as a requires string.
-def requiresMelee():
-    """Returns a requires string that checks if the player has unlocked the tank."""
-    return "|Figher Level:15| or |Black Belt Level:15| or |Thief Level:15|"
-
-
-def beat_story(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    def can_beat_story():
-        return state.has("Progressive Chapter", player, 7)
-
-    def can_beat_dlc():
-        return state.has("Progressive Chapter", player, 9)
-
-    story_goal = is_option_enabled(multiworld, player, "story_goal")
-    dlc = is_option_enabled(multiworld, player, "dlc")
-    dlc_goal = is_option_enabled(multiworld, player, "dlc_goal")
-
-    return not story_goal or can_beat_story() and (not dlc or not dlc_goal or can_beat_dlc())
-
-
-def wish_hunt(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    goal = get_option_value(multiworld, player, "goal")
-    if goal not in [0, 2]:
-        return True
-
-    required = get_option_value(multiworld, player, "wish_hunt_required")
-
-    return state.has("Lost Wish", player, required)
-
-
-def life_mastery(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    goal = get_option_value(multiworld, player, "goal")
-    if goal not in [1, 2]:
-        return True
-
-    life_licenses = is_option_enabled(multiworld, player, "life_licenses")
-    if not life_licenses:
-        return True
-
-    lives_progressive = is_option_enabled(multiworld, player, "lives_progressive")
-    lives_fast = is_option_enabled(multiworld, player, "lives_fast")
-    life_mastery_rank = get_option_value(multiworld, player, "life_mastery_rank")
-    life_mastery_count = get_option_value(multiworld, player, "life_mastery_count")
-
-    if not lives_progressive:
-        item_name = "{life} License"
-        item_count = 1
+def format_for_rb(result: str | bool) -> str:
+    if result == "0" or result == False:
+        return "{False_()}"
+    elif result == "1" or result == True:
+        return ""
     else:
-        item_name = "Fast Progressive {life} License" if lives_fast else "Progressive {life} License"
-        rank = Rank(life_mastery_rank)
-        item_count = rank.fast_requirement if lives_fast else rank.full_requirement
+        return result
+
+
+prog_level_cap = {0: 5, 1: 10, 2: 15, 3: 20, 4: 25, 5: 30, 6: 35, 7: 99, 8: 150, 9: 200}
+def has_level(world: World, level: str) -> str | bool:
+    int_level = int(level.strip())
+    chapter_req = next(ch for ch in range(0, 10) if prog_level_cap[ch] >= int_level)
+
+    if not world.options.include_levels.value:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+    if not world.options.experience_logic.value:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+
+    requires = "{ItemValue(Levels:" + level.strip() + ")}"
+    if chapter_req:
+        requires += f" AND |[Chapter {chapter_req}]|"
+    return requires
+
+def has_levelRule(world: World, level: str) -> str:
+    value = has_level(world, level)
+    return format_for_rb(value)
+
+
+prog_skill_cap = {0: 2, 1: 3, 2: 5, 3: 7, 4: 9, 5: 11, 6: 13, 7: 15, 8: 17, 9: 20}
+def has_skill(world: World, skill: str, level: str, life: str) -> str | bool:
+    int_level = int(level.strip())
+    chapter_req = next(ch for ch in range(0, 10) if prog_skill_cap[ch] >= int_level)
+
+    if not world.options.include_skills.value:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+    if not world.options.skill_logic.value:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+
+    requires = "{ItemValue(" + skill.strip() + " Levels:" + level.strip() + ")}"
+    if world.options.include_licenses.value:
+        if not world.options.licenses_progressive.value:
+            requires += " AND {OptOne(|" + life + " License|)}"
+        else:
+            requires += " AND {OptOne(|Progressive " + life + " License|)}"
+    if chapter_req:
+        requires += f" AND |[Chapter {chapter_req}]|"
+    return requires
+
+def has_skillRule(world: World, skill: str, level: str, life: str) -> str:
+    value = has_skill(world, skill, level, life)
+    return format_for_rb(value)
+
+
+prog_rarity_cap = {0: -1, 1: 1, 2: 2, 3: 3, 4: 3, 5: 4, 6: 4, 7: 5, 8: 5, 9: 5}
+def has_rarity(world: World, item: str, rarity: str, life: str) -> str | bool:
+    int_rarity = int(rarity.strip())
+    chapter_req = next(ch for ch in range(0, 10) if prog_rarity_cap[ch] >= int_rarity)
+
+    if not world.options.include_rarities:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+
+    if not world.options.include_licenses or life == "Any":
+        if int(rarity.strip()) < 1:
+            return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+        requires = "{OptOne(|" + item + " Rarity:" + rarity + "|)}"
+    elif not world.options.licenses_progressive:
+        if int(rarity.strip()) < 1:
+            requires = "{OptOne(|" + life + " License|)}"
+        else:
+            requires = "{OptOne(|" + item + " Rarity:" + rarity + "|)} AND {OptOne(|" + life + " License|)}"
+    else:
+        if int(rarity.strip()) < 1:
+            requires = "{OptOne(|Progressive " + life + " License|)}"
+        else:
+            requires = "{OptOne(|" + item + " Rarity:" + rarity + "|)} AND {OptOne(|Progressive " + life + " License|)}"
+    if chapter_req:
+        requires += f" AND |[Chapter {chapter_req}]|"
+    return requires
+
+def has_rarityRule(world: World, item: str, rarity: str, life: str) -> str:
+    value = has_rarity(world, item, rarity, life)
+    return format_for_rb(value)
+
+
+def value_name(name: str):
+    from ..Helpers import ProgItemsCat, format_state_prog_items_key
+    return format_state_prog_items_key(ProgItemsCat.VALUE, name)
+
+
+def goal(world: World, state: CollectionState, player: int) -> str | bool:
+    story_goal = world.options.story_goal.value
+    dlc_goal = world.options.dlc_goal.value
+    life_mastery_goal = world.options.life_mastery_goal.value
+    wish_hunt_goal = world.options.wish_hunt_goal.value
+    bingo_goal = world.options.bingo_goal.value
+
+    requires = []
+    if story_goal:
+        requires.append(beat_story())
+    if dlc_goal:
+        requires.append(beat_dlc())
+    if wish_hunt_goal:
+        requires.append(wish_hunt(world))
+    if life_mastery_goal:
+        requires.append(life_mastery(world, state, player))
+    if bingo_goal:
+        requires.append(complete_bingo(world, state, player))
+
+    return True if not len(requires) else " AND ".join(requires)
+
+
+def beat_story() -> str:
+    return "|Beat Main Story|"
+
+
+def beat_dlc() -> str:
+    return "|Beat DLC Story|"
+
+
+def wish_hunt(world: World) -> str:
+    required = world.options.wish_hunt_required.value
+    return f"|Lost Wish:{required}|"
+
+
+def life_mastery(world: World, state: CollectionState, player: int) -> str | bool:
+    from .Data import life_names
+
+    include_licenses = world.options.include_licenses.value
+    if not include_licenses:
+        return True
+
+    life_mastery_rank = world.options.life_mastery_rank.value
+    life_mastery_count = world.options.life_mastery_count.value
 
     life_count = 0
-    for life in Life:
-        if state.has(item_name.replace("{life}", life.description), player, item_count):
+    for life in life_names:
+        if state.has(value_name(f"{life}:{life_mastery_rank}", player)):
             life_count += 1
         if life_count >= life_mastery_count:
             return True
 
     return False
 
-def has_any_license(world: World, multiworld: MultiWorld, state: CollectionState, player: int, rank_name: str):
-    for life in Life:
-        if has_license(world, multiworld, state, player, f"{rank_name} {life.description}"):
-            return True
+def complete_bingo(world: World, state: CollectionState, player: int) -> str | bool:
+    bingo_count = world.options.bingo_count.value
 
-    return False
+    #return ""
 
-def has_license(world: World, multiworld: MultiWorld, state: CollectionState, player: int, rank_and_life: str):
+    if bingo_count == 0:
+        return "[Bingo Board Complete]"
+
+    return state.has_from_list(*world.item_and_event_name_groups["Bingo Line"], player, bingo_count)
+
+    # return "||[Bingo Board Complete]"
+
+    # event_names = (["[Bingo Board Row {row}]" for row in range(1, 10)] +
+    #     ["[Bingo Board Column {col}]" for col in range(1, 10)] +
+    #     ["Bingo Board First Diagonal", "Bingo Board Second Diagonal"])
+    
+    # event_count = 0
+    # for event_name in event_names:
+    #     if state.has(event_name, player):
+    #         event_count += 1
+    #     if event_count >= bingo_count:
+    #         return True
+
+    # return False
+
+if use_rulebuilder:
+    from rule_builder.rules import HasGroup, HasFromList, And, Has, Rule, True_
+    @dataclass()
+    class beat_storyRule(Rule["ManualWorld"], game=game_name):
+        def _instantiate(self, world: "ManualWorld") -> Rule.Resolved:
+            return Has("Beat Main Story").resolve(world)
+
+    @dataclass()
+    class beat_dlcRule(Rule["ManualWorld"], game=game_name):
+        def _instantiate(self, world: "ManualWorld") -> Rule.Resolved:
+            return Has("Beat DLC Story").resolve(world)
+
+    @dataclass()
+    class wish_huntRule(Rule["ManualWorld"], game=game_name):
+        def _instantiate(self, world: "ManualWorld") -> Rule.Resolved:
+            required = world.options.wish_hunt_required.value
+            return Has("Lost Wish", required).resolve(world)
+
+    @dataclass()
+    class life_masteryRule(Rule["ManualWorld"], game=game_name):
+        def _instantiate(self, world: "ManualWorld") -> Rule.Resolved:
+            from .Data import life_names
+
+            include_licenses = world.options.include_licenses.value
+            if not include_licenses:
+                return True_().resolve(world)
+
+            life_mastery_count = world.options.life_mastery_count.value
+            masteries = [f"[{life} Mastery]" for life in life_names if life is not None]
+
+            return HasFromList(*masteries, count=life_mastery_count).resolve(world)
+
+    @dataclass()
+    class complete_bingoRule(Rule["ManualWorld"], game=game_name):
+        def _instantiate(self, world: "ManualWorld") -> Rule.Resolved:
+
+            #return True_().resolve(world)
+
+            bingo_count = world.options.bingo_count.value
+            if bingo_count == 0:
+                return Has("[Bingo Board Complete]").resolve(world)
+
+            # return Has("[Bingo Board Complete]").resolve(world)
+
+            # event_names = (["[Bingo Board Row {row}]" for row in range(1, 10)] +
+            #     ["[Bingo Board Column {col}]" for col in range(1, 10)] +
+            #     ["Bingo Board First Diagonal", "Bingo Board Second Diagonal"])
+
+            return HasFromList(*world.item_and_event_name_groups["Bingo Line"], count=bingo_count).resolve(world)
+
+    @dataclass()
+    class goalRule(Rule["ManualWorld"], game=game_name):
+        def _instantiate(self, world: "ManualWorld") -> Rule.Resolved:
+
+            story_goal = world.options.story_goal.value
+            dlc_goal = world.options.dlc_goal.value
+            life_mastery_goal = world.options.life_mastery_goal.value
+            wish_hunt_goal = world.options.wish_hunt_goal.value
+            bingo_goal = world.options.bingo_goal.value
+
+            rules = []
+            if story_goal:
+                rules.append(beat_storyRule())
+            if dlc_goal:
+                rules.append(beat_dlcRule())
+            if wish_hunt_goal:
+                rules.append(wish_huntRule())
+            if life_mastery_goal:
+                rules.append(life_masteryRule())
+            if bingo_goal:
+                rules.append(complete_bingoRule())
+
+            return And(*rules).resolve(world)
+
+
+prog_license_cap = {0: 1, 1: 2, 2: 2, 3: 3, 4: 3, 5: 4, 6: 4, 7: 5, 8: 8, 9: 8}
+def has_any_license(world: World, rank_name: str) -> str | bool:
+    from .Data import rank_names
+    from ..Rules import ItemValue
+
+    available_lives = world.strict_life_ids
+
+    rank = rank_name
+    requirement = rank_names.index(rank)
+    chapter_req = next(ch for ch in range(0, 10) if prog_license_cap[ch] >= requirement)
+
+    include_licenses = world.options.include_licenses.value
+    if not include_licenses:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+
+    item_value_req = "(" + "OR".join(["{ItemValue(" + f"{life}:{requirement}" + ")}"
+                                      for life in available_lives]) + ")"
+    return item_value_req if not chapter_req else item_value_req + f" AND |[Chapter {chapter_req}]|"
+
+def has_any_licenseRule(world: World, rank_name: str) -> str:
+    value = has_any_license(world, rank_name)
+    return format_for_rb(value)
+
+
+def has_license(world: World, rank_and_life: str) -> str | bool:
+    from .Data import rank_names
+    from ..Rules import ItemValue
+
     parts = rank_and_life.split()
     if len(parts) != 2:
         raise Exception(f"Invalid rank and life parameter '{rank_and_life}'.")
 
-    life = Life.from_description(parts[1])
+    life = parts[1]
+    rank = parts[0]
+    requirement = rank_names.index(rank)
+    chapter_req = next(ch for ch in range(0, 10) if prog_license_cap[ch] >= requirement)
 
-    life_licenses = is_option_enabled(multiworld, player, "life_licenses")
-    if not life_licenses:
-        return True
+    include_licenses = world.options.include_licenses.value
+    if not include_licenses:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
 
-    rank = Rank.from_description(parts[0])
+    item_value_req = "{ItemValue(" + f"{life}:{requirement}" + ")}"
+    return item_value_req if not chapter_req else item_value_req + f" AND |[Chapter {chapter_req}]|"
 
-    item_restrictions = is_option_enabled(multiworld, player, "item_restrictions")
-    if item_restrictions:
-        for item_name in life.required_items:
-            if rank.item_rarity < 1:
-                continue
-            if not state.has(item_name, player, rank.item_rarity):
-                return False
-
-    lives_progressive = is_option_enabled(multiworld, player, "lives_progressive")
-    if not lives_progressive:
-        return state.has(f"{life.description} License", player)
-
-    if rank.min_chapter and not state.has("Progressive Chapter", player, rank.min_chapter):
-        return False
-
-    lives_fast = is_option_enabled(multiworld, player, "lives_fast")
-    if not lives_fast:
-        return state.has(f"Progressive {life.description} License", player, rank.full_requirement)
-
-    return state.has(f"Fast Progressive {life.description} License", player, rank.fast_requirement)
+def has_licenseRule(world: World, rank_and_life: str) -> str:
+    value = has_license(world, rank_and_life)
+    return format_for_rb(value)
 
 
-# def item_restrictions(world: World, multiworld: MultiWorld, state: CollectionState, player: int, count_str: str):
-#     if not is_option_enabled(multiworld, player, "lives_restricted"):
-#         return True
-#
-#     count_str = count_str.strip()
-#     count = int(count_str) if count_str.isnumeric() else 0
-#     return state.has_group("Item Restrictions", player, count)
+def has_optional_license(world: World, rank_and_life: str) -> str:
+    from .Data import rank_names
+    from ..Rules import ItemValue
+
+    parts = rank_and_life.split()
+    if len(parts) != 2:
+        raise Exception(f"Invalid rank and life parameter '{rank_and_life}'.")
+
+    life = parts[1]
+    rank = parts[0]
+    requirement = rank_names.index(rank)
+    chapter_req = next(ch for ch in range(0, 10) if prog_license_cap[ch] >= requirement)
+
+    include_licenses = world.options.include_licenses.value
+    if not include_licenses or life not in world.available_lives:
+        return True if not chapter_req else f"|[Chapter {chapter_req}]|"
+
+    item_value_req = "{ItemValue(" + f"{life}:{requirement}" + ")}"
+    return item_value_req if not chapter_req else item_value_req + f" AND |[Chapter {chapter_req}]|"
+
+def has_optional_licenseRule(world: World, rank_and_life: str) -> str:
+    value = has_optional_license(world, rank_and_life)
+    return format_for_rb(value)
 
 
-def bliss_bonuses(world: World, multiworld: MultiWorld, state: CollectionState, player: int, count_str: str):
-    if not is_option_enabled(multiworld, player, "bliss"):
-        return True
-
-    count_str = count_str.strip()
-    count = int(count_str) if count_str.isnumeric() else 0
-    return state.has_group("Bliss Bonuses", player, count)
-
-
-def can_fight(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
+def can_fight() -> bool:
     return True
 
+def can_fightRule() -> str:
+    value = can_fight()
+    return format_for_rb(value)
 
-def can_cast_magic(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return has_license(world, multiworld, state, player, f"{Rank.FLEDGLING.description} {Life.MAGICIAN.description}")
+
+def can_cast_magic(world: World) -> str | bool:
+    return has_license(world, f"Fledgling Magician")
+
+def can_cast_magicRule(world: World) -> str:
+    value = can_cast_magic(world)
+    return format_for_rb(value)
 
 
-def can_heal(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
+def can_heal() -> bool:
     return True
 
+def can_healRule() -> str:
+    value = can_heal()
+    return format_for_rb(value)
 
-def completed_chapter(world: World, multiworld: MultiWorld, state: CollectionState, player: int, chapter_str: str):
+
+def chapter_access(chapter_str: str) -> str:
     chapter_str = chapter_str.strip()
     chapter = int(chapter_str) if chapter_str.isnumeric() else 1
-    return state.has("Progressive Chapter", player, chapter)
+    return f"|[Chapter {chapter}]|"
+
+def chapter_accessRule(chapter_str: str) -> str:
+    value = chapter_access(chapter_str)
+    return format_for_rb(value)
 
 
-def west_grassy_plains_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "1")
+def west_grassy_plains_access() -> str:
+    return chapter_access("1")
+
+def west_grassy_plains_accessRule() -> str:
+    value = west_grassy_plains_access()
+    return format_for_rb(value)
 
 
-def snowpeak_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "2")
+def snowpeak_access() -> str:
+    return chapter_access("2")
+
+def snowpeak_accessRule() -> str:
+    value = snowpeak_access()
+    return format_for_rb(value)
 
 
-def port_puerto_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "3")
+def port_puerto_access() -> str:
+    return chapter_access("3")
+
+def port_puerto_accessRule() -> str:
+    value = port_puerto_access()
+    return format_for_rb(value)
 
 
-def al_maajik_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "4")
+def al_maajik_access() -> str:
+    return chapter_access("4")
+
+def al_maajik_accessRule() -> str:
+    value = al_maajik_access()
+    return format_for_rb(value)
+    
+
+def elderwood_village_access() -> str:
+    return chapter_access("5")
+
+def elderwood_village_accessRule() -> str:
+    value = elderwood_village_access()
+    return format_for_rb(value)
 
 
-def elderwood_village_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "5")
+def terra_nimbus_access() -> str:
+    return chapter_access("6")
+
+def terra_nimbus_accessRule() -> str:
+    value = terra_nimbus_access()
+    return format_for_rb(value)
 
 
-def terra_nimbus_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "6")
+def finished_storyline() -> str:
+    return chapter_access("7")
+
+def finished_storylineRule() -> str:
+    value = finished_storyline()
+    return format_for_rb(value)
 
 
-def finished_storyline(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "7")
+def origin_island_access() -> str:
+    return chapter_access("8")
+
+def origin_island_accessRule() -> str:
+    value = origin_island_access()
+    return format_for_rb(value)
 
 
-def origin_island_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "7") # TODO: also add event here for the right location that gives access to this
+def trials_access() -> str:
+    return chapter_access("9")
+
+def trials_accessRule() -> str:
+    value = trials_access()
+    return format_for_rb(value)
 
 
-def trials_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return completed_chapter(world, multiworld, state, player, "8") # TODO: also add event here for the right location that gives access to this
-
-
-def has_fairy_access(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    if not is_option_enabled(multiworld, player, "bliss"):
+def has_fairy_access(world: World) -> str | bool:
+    if not world.options.include_bliss.value:
         return True
 
-    return state.has("More Customization", player, 3)
+    if not world.options.bliss_customization.value:
+        return True
+
+    return "|More Customization:3|"
+
+def has_fairy_accessRule(world: World) -> str:
+    value = has_fairy_access(world)
+    return format_for_rb(value)
 
 
-def has_better_shopping(world: World, multiworld: MultiWorld, state: CollectionState, player: int, number_str: str):
-    if not is_option_enabled(multiworld, player, "bliss"):
+def has_better_shopping(world: World, number_str: str) -> str | bool:
+    if not world.options.include_bliss.value:
+        return True
+
+    if not world.options.bliss_shopping.value:
         return True
 
     number_str = number_str.strip()
     number = int(number_str) if number_str.isnumeric() else 1
-    return state.has("Better Shopping", player, number)
+    return f"|Better Shopping:{number}|"
+
+def has_better_shoppingRule(world: World, number_str: str) -> str:
+    value = has_better_shopping(world, number_str)
+    return format_for_rb(value)
 
 
-def better_castele_shopping(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return has_better_shopping(world, multiworld, state, player, "1")
+def better_castele_shopping(world: World) -> str | bool:
+    return has_better_shopping(world, "1")
+
+def better_castele_shoppingRule(world: World) -> str:
+    value = has_better_shoppingRule(world, "1")
+    return format_for_rb(value)
 
 
-def better_port_shopping(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return has_better_shopping(world, multiworld, state, player, "2")
+def better_port_shopping(world: World) -> str | bool:
+    return has_better_shopping(world, "2")
+
+def better_port_shoppingRule(world: World) -> str:
+    value = has_better_shoppingRule(world, "2")
+    return format_for_rb(value)
 
 
-def better_desert_shopping(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return has_better_shopping(world, multiworld, state, player, "3")
+def better_desert_shopping(world: World) -> str | bool:
+    return has_better_shopping(world, "3")
+
+def better_desert_shoppingRule(world: World) -> str:
+    value = has_better_shoppingRule(world, "3")
+    return format_for_rb(value)
 
 
-def better_traveling_shopping(world: World, multiworld: MultiWorld, state: CollectionState, player: int):
-    return has_better_shopping(world, multiworld, state, player, "4")
+def better_traveling_shopping(world: World) -> str | bool:
+    return has_better_shopping(world, "4")
+
+def better_traveling_shoppingRule(world: World) -> str:
+    value = has_better_shoppingRule(world, "4")
+    return format_for_rb(value)
