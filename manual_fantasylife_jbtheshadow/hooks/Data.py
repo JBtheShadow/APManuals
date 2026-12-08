@@ -44,8 +44,8 @@ def after_load_item_file(item_table: list) -> list:
         from .Options import LogicalLevelsPerLevelPack
         return [{
             "count": int(200 / size) + (200 % size > 0),
-            "name": f"Level Pack ({size}x)",
-            "category": [ "Levels", f"Level Pack ({size}x)" ],
+            "name": f"{size}x Level Pack",
+            "category": [ "Levels", f"Level Packs - {size}x" ],
             "progression": True,
             "value": { "Levels": size }
         } for size in range(LogicalLevelsPerLevelPack.range_start, LogicalLevelsPerLevelPack.range_end + 1)]
@@ -56,13 +56,13 @@ def after_load_item_file(item_table: list) -> list:
     def build_skill_level_items():
         from .Options import LogicalSkillLevelsPerLevelPack
         def build_category(life, size):
-            categories = [ "Skill Levels", f"Skill Level Pack ({size}x)" ]
+            categories = [ "Skill Levels", f"Skill Level Packs - {size}x" ]
             if len(life or "") > 0 and life != "Any":
                 categories.append(life)
             return categories
         return [{
             "count": int(20 / size) + (20 % size > 0),
-            "name": f"{skill} Level Pack ({size}x)",
+            "name": f"{skill} {size}x Level Pack",
             "category": build_category(life, size),
             "progression": True,
             "value": { f"{skill} Levels": size }
@@ -255,12 +255,12 @@ def after_load_category_file(category_table: dict) -> dict:
     from .Options import LogicalLevelsPerLevelPack, LogicalSkillLevelsPerLevelPack, ShopMaxItemCost
 
     category_table.update({
-        f"Level Pack ({size}x)": { "hidden": True }
+        f"Level Packs -  {size}x": { "hidden": True }
         for size in range(LogicalLevelsPerLevelPack.range_start, LogicalLevelsPerLevelPack.range_end + 1)
     })
 
     category_table.update({
-        f"Skill Level Pack ({size}x)": { "hidden": True }
+        f"Skill Level Packs - {size}x": { "hidden": True }
         for size in range(LogicalSkillLevelsPerLevelPack.range_start, LogicalSkillLevelsPerLevelPack.range_end + 1)
     })
 

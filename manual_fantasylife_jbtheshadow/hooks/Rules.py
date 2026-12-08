@@ -324,7 +324,9 @@ def chapter_required_for_rank_name(rank_name: str) -> int:
         return 3
     if rank_name == "Expert":
         return 5
-    if rank_name in ("Master", "Hero", "Legend"):
+    if rank_name == "Master":
+        return 6
+    if rank_name in ("Hero", "Legend"):
         return 7
     if rank_name in ("Demi-Creator", "Creator"):
         return 8
@@ -355,7 +357,6 @@ def has_any_licenseRule(world: World, rank_name: str) -> str:
 
 def has_license(world: World, rank_and_life: str) -> str | bool:
     from .Data import rank_names
-    from ..Rules import ItemValue
 
     parts = rank_and_life.split()
     if len(parts) != 2:

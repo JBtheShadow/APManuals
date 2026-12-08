@@ -580,7 +580,7 @@ def before_create_items_all(
             item_config[f"Progressive {life} License"] = {"progression": licenses_max_rank}
 
     if include_levels and experience_logic:
-        item_name = f"Level Pack ({experience_pack_size}x)"
+        item_name = f"{experience_pack_size}x Level Pack"
         count = int(experience_max_level / experience_pack_size) + (experience_max_level % experience_pack_size > 0)
         item_config[item_name] = {"progression": int(count)}
 
@@ -589,7 +589,7 @@ def before_create_items_all(
         for skill in skill_names:
             if skill is None or len(skill) <= 0:
                 continue
-            item_name = f"{skill} Level Pack ({skill_pack_size}x)"
+            item_name = f"{skill} {skill_pack_size}x Level Pack"
             if is_item_name_enabled(multiworld, player, item_name):
                 item_config[item_name] = {"progression": int(count)}
 
