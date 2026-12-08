@@ -34,16 +34,16 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
             number = int(x.replace("Other Requests #", ""))
             if number > requests_count:
                 return False
-        case x if x.startswith("Level Pack "):
+        case x if x.startswith("Level Packs - "):
             if not include_levels or not experience_logic:
                 return False
-            size = int(x.replace("Level Pack (", "").replace("x)", ""))
+            size = int(x.replace("Level Packs - ", "").replace("x", ""))
             if size != experience_pack_size:
                 return False
-        case x if x.startswith("Skill Level Pack "):
+        case x if x.startswith("Skill Level Packs - "):
             if not include_skills or not skill_logic:
                 return False
-            size = int(x.replace("Skill Level Pack (", "").replace("x)", ""))
+            size = int(x.replace("Skill Level Packs - ", "").replace("x", ""))
             if size != skill_pack_size:
                 return False
         case x if x.startswith("Shop Price -"):
