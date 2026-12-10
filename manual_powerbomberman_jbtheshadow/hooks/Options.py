@@ -44,6 +44,34 @@ class IncludeHandicaps(DefaultOnToggle):
     """Includes useful handicaps to make matches easier at the start. 
     For Louie or collectible handicaps you can only use the ones you've unlocked from their respective categories."""
 
+class StartingBombers(NamedRange):
+    """Sets how many bombers to receive at the start of the run."""
+    display_name = "Number of Starting Bombers"
+    range_start = 2
+    range_end = 12
+    special_range_names = {
+        "minimum": 2,
+        "default": 6,
+        "max_standard": 8,
+        "max_wide": 12
+    }
+    default = special_range_names["default"]
+
+class TotalBombers(NamedRange):
+    """Sets how many bombers will be included in the multiworld, and in turn, how many bombers you need to goal."""
+    display_name = "Total Number of Bombers"
+    range_start = 15
+    range_end = 748
+    special_range_names = {
+        "minimum": 15,
+        "some": 30,
+        "several": 50,
+        "a lot": 100,
+        "too many": 300,
+        "all": 748
+    }
+    default = special_range_names["some"]
+
 class WideArena(Toggle):
     display_name = "Include Wide Arena Matches"
 
@@ -77,6 +105,8 @@ def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, T
     options["include_online"] = IncludeOnline
     options["include_detrimental"] = IncludeDetrimental
     options["include_handicaps"] = IncludeHandicaps
+    options["starting_bombers"] = StartingBombers
+    options["total_bombers"] = TotalBombers
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options

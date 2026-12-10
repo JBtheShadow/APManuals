@@ -41,6 +41,8 @@ def before_is_item_enabled(multiworld: MultiWorld, player: int, item:  dict[str,
         if world.options.battle_royale.value and "Battle Stages - Battle Royale" in item["category"]:
             return True
         return False
+    if "Bombers" in item["category"]:
+        return item["name"] in world.chosen_bombers 
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

@@ -1,7 +1,7 @@
 {
 	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
     "data": [
-        { "name": "Dummy Goal", "category": ["Victory"], "requires": "|@Battle Stages:100%|", "victory": true },
+        { "name": "Saved All Bombers", "category": ["Victory"], "requires": "|@Bombers:100%|", "victory": true },
 
         { "name": "Pick Up a Bomb Up", "category": ["Collectables"], "requires": "|Bomb Up|" },
         { "name": "Pick Up a Fire Up", "category": ["Collectables"], "requires": "|Fire Up|" },

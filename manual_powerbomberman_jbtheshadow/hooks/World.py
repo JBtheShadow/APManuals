@@ -50,9 +50,48 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
         not world.options.king_battle.value and
         not world.options.battle_royale.value
     ):
-        logging.info(f"Power Bomberman, player {player}: At least one game mode must be included.")
-        logging.info(f"Power Bomberman, player {player}: Including Survival Battle to ensure enough locations exist.")
+        logging.warning(f"Power Bomberman, player {player}: At least one game mode must be included.")
+        logging.warning(f"Power Bomberman, player {player}: Including Survival Battle to ensure enough locations exist.")
         world.options.survival_battle.value = True
+
+    from .Data import stage_counts, handicap_counts, bombers
+
+    free_locations = 0
+    if world.options.wide_arena.value:
+        free_locations += stage_counts["Wide Arena"]["free"]
+    if world.options.survival_battle.value:
+        free_locations += stage_counts["Survival Battle"]["free"]
+    if world.options.reversi_battle.value:
+        free_locations += stage_counts["Reversi Battle"]["free"]
+    if world.options.dodge_battle.value:
+        free_locations += stage_counts["Dodge Battle"]["free"]
+    if world.options.hyper_battle.value:
+        free_locations += stage_counts["Hyper Battle"]["free"]
+    if world.options.king_battle.value:
+        free_locations += stage_counts["King Battle"]["free"]
+    if world.options.battle_royale.value:
+        free_locations += stage_counts["Battle Royale"]["free"]
+
+    bomber_locations = world.options.total_bombers.value - world.options.starting_bombers.value
+    if bomber_locations > free_locations:
+        logging.warning(f"Power Bomberman, player {player}: Not enough locations to place the informed total of bombers.")
+        logging.warning(f"Power Bomberman, player {player}: Lowering this number to {free_locations}.")
+        bomber_locations = free_locations
+        world.options.total_bombers.value = bomber_locations
+        free_locations = 0
+    else:
+        free_locations -= bomber_locations
+
+    bomber_names = [row["Name"] for row in bombers]
+    world.chosen_bombers = world.random.sample(bomber_names, bomber_locations + world.options.starting_bombers.value)
+
+    if world.options.include_handicaps.value:
+        if free_locations <= 0:
+            logging.warning(f"Power Bomberman, player {player}: Not enough locations to place any handicaps. Disabling this option.")
+            world.options.include_handicaps.value = False
+        elif handicap_counts["all"] < free_locations:
+            logging.info(f"Power Bomberman, player {player}: Not enough locations to place all handicaps. Generation is still possible though.")
+
 
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     """
@@ -106,6 +145,12 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     #
     # Because multiple copies of an item can exist, you need to add an item name
     # to the list multiple times if you want to remove multiple copies of it.
+
+    starting_bombers = world.random.sample(world.chosen_bombers, world.options.starting_bombers.value)
+    for item_name in starting_bombers:
+        item = next(i for i in item_pool if i.name == item_name)
+        world.push_precollected(item)
+        remove_specific_item(item_pool, item)
 
     for itemName in itemNamesToRemove:
         item = next(i for i in item_pool if i.name == itemName)

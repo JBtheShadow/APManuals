@@ -95,6 +95,8 @@
         { "name": "Bottlooi - Violet", "category": ["Louies"], "progression": true },
         { "name": "Bundorooi - Maroon", "category": ["Louies"], "progression": true },
         { "name": "Gozarooi - Navy", "category": ["Louies"], "progression": true },
-        { "name": "Tatarooi - Olive", "category": ["Louies"], "progression": true }
+        { "name": "Tatarooi - Olive", "category": ["Louies"], "progression": true },
+
+        { "count": 0, "name": "Coins", "category": ["Filler"] }
     ]
 }

@@ -33,6 +33,19 @@ stage_columns = [
     { "header": "SV", "suffix": "", "mode": "Battle Royale" },
     { "header": "WV", "suffix": "", "mode": "Wide Arena" },
 ]
+stage_counts = {
+    "Survival Battle": { "stages": 66, "variations": 587, "free": 521 },
+    "Reversi Battle": { "stages": 27, "variations": 238, "free": 211 },
+    "Dodge Battle": { "stages": 37, "variations": 180, "free": 143 },
+    "Hyper Battle": { "stages": 29, "variations": 62, "free": 33 },
+    "King Battle": { "stages": 19, "variations": 39, "free": 20 },
+    "Battle Royale": { "stages": 66, "variations": 587, "free": 521 },
+    "Wide Arena": { "stages": 15, "variations": 65, "free": 50 }
+}
+handicap_counts = {
+    "useful": 16,
+    "all": 43
+}
 
 # called after the game.json file has been loaded
 def after_load_game_file(game_table: dict) -> dict:
@@ -73,7 +86,21 @@ def after_load_item_file(item_table: list) -> list:
             item["category"].append("Battle Stages - Wide Arena")
         
         item_table.append(item)
-    #endregion Stages
+    #endregion Stage Items
+
+    #region Bomber Items
+    for row in bombers:
+        item = {
+            "name": row["Name"],
+            "category": [
+                "Bombers",
+                f"Bombers - {row["Group"]}"
+            ],
+            "progression_skip_balancing": True
+        }
+
+        item_table.append(item)
+    #endregion Bomber Items
     return item_table
 
 # NOTE: Progressive items are not currently supported in Manual. Once they are,
