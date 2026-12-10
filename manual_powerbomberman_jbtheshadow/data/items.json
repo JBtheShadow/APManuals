@@ -5,7 +5,7 @@
         { "classification_count": { "useful": 3, "filler": 6 }, "name": "Bomb Handicap", "category": ["Handicaps"] },
         { "classification_count": { "useful": 3, "filler": 6 }, "name": "Speed Handicap", "category": ["Handicaps"] },
         { "classification_count": { "useful": 3, "filler": 6 }, "name": "Heart Handicap", "category": ["Handicaps"] },
-        { "name": "Louie Handicap", "category": ["Handicaps"], "useful": true },
+        { "name": "Louie Handicap", "category": ["Handicaps"], "progression": true },
         { "classification_count": { "useful": 3, "filler": 3 }, "name": "Collectable Handicap", "category": ["Handicaps"] },
 
         { "name": "Survival Battle", "category": ["Game Modes"], "progression": true },
@@ -15,6 +15,13 @@
         { "name": "King Battle", "category": ["Game Modes"], "progression": true },
         { "name": "Battle Royale", "category": ["Game Modes"], "progression": true },
         { "name": "Wide Arena", "category": ["Game Modes"], "progression": true },
+
+        { "name": "Edit Stage Items", "category": ["Game Options"], "progression": true },
+        { "name": "Edit Stage Eggs", "category": ["Game Options"], "progression": true },
+        { "name": "Edit Handicaps", "category": ["Game Options"], "progression": true },
+        { "count": 10, "name": "Tag Match Partner", "category": ["Game Options"], "useful": true },
+        { "name": "Edit CPU Difficulty", "category": ["Game Options"], "useful": true },
+        { "name": "Edit Rounds per Game", "category": ["Game Options"], "useful": true },
 
         { "name": "Bomb Up", "category": ["Collectables"], "progression": true },
         { "name": "Fire Up", "category": ["Collectables"], "progression": true },

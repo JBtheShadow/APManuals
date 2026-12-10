@@ -13,7 +13,7 @@
     { "item_categories": ["Battle Stages - Battle Royale"], "random": 1, "if_previous_item": ["Battle Royale"] },
     { "item_categories": ["Battle Stages - Wide Arena"], "random": 1, "if_previous_item": ["Wide Arena"] }
   ],
-  "death_link": false,
+  "death_link": true,
   "starting_index": 1,
   "unused_goals_are_locations": false
 }

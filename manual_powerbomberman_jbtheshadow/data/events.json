@@ -1,4 +1,10 @@
 {
 	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
-    "data": []
+    "data": [
+        { "name": "Stage Can Spawn Items", "requires": "|Survival Battle| OR |Reversi Battle| OR |Hyper Battle| OR |King Battle| OR |Battle Royale| OR |Wide Arena|" },
+        { "name": "Can Find Items", "requires": "|Stage Can Spawn Items| AND (|Edit Stage Items|)" },
+        { "name": "Can Edit Louie Handicap", "requires": "{YamlDisabled(include_handicaps)} OR |Louie Handicap|" },
+        { "name": "Can Get Eggs", "requires": "|Edit Stage Eggs| OR (|Can Edit Louie Handicap| AND |Edit Handicaps|)" },
+        { "name": "Can Find Louies", "requires": "|Stage Can Spawn Items| AND |Can Get Eggs|" }
+    ]
 }

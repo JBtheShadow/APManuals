@@ -56,7 +56,8 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
 
     from .Data import stage_counts, handicap_counts, bombers
 
-    free_locations = 0
+    # Start with a negative number here since some items don't have matching locations
+    free_locations = -20
     if world.options.wide_arena.value:
         free_locations += stage_counts["Wide Arena"]["free"]
     if world.options.survival_battle.value:
