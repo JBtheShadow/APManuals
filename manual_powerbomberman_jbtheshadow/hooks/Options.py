@@ -32,8 +32,51 @@ class TotalCharactersToWinWith(Range):
     range_end = 50
     default = 50
 
+class IncludeOnline(Toggle):
+    """Includes the Invisibility and Blast Lens collectables only found in online matches."""
+    display_name = "Include Online-Only Items"
+
+class IncludeDetrimental(Toggle):
+    """Includes the Bomb Down, Fire Down, Geta, Skull and Salt Bomb collectables."""
+    display_name = "Include Detrimental Items"
+
+class IncludeHandicaps(DefaultOnToggle):
+    """Includes useful handicaps to make matches easier at the start. 
+    For Louie or collectible handicaps you can only use the ones you've unlocked from their respective categories."""
+
+class WideArena(Toggle):
+    display_name = "Include Wide Arena Matches"
+
+class SurvivalBattle(DefaultOnToggle):
+    display_name = "Include Survival Battle Matches"
+
+class ReversiBattle(Toggle):
+    display_name = "Include Reversi Battle Matches"
+
+class DodgeBattle(Toggle):
+    display_name = "Include Dodge Battle Matches"
+
+class HyperBattle(Toggle):
+    display_name = "Include Hyper Battle Matches"
+
+class KingBattle(Toggle):
+    display_name = "Include King Battle Matches"
+
+class BattleRoyale(Toggle):
+    display_name = "Include Battle Royale Matches"
+
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
+    options["wide_arena"] = WideArena
+    options["survival_battle"] = SurvivalBattle
+    options["reversi_battle"] = ReversiBattle
+    options["dodge_battle"] = DodgeBattle
+    options["hyper_battle"] = HyperBattle
+    options["king_battle"] = KingBattle
+    options["battle_royale"] = BattleRoyale
+    options["include_online"] = IncludeOnline
+    options["include_detrimental"] = IncludeDetrimental
+    options["include_handicaps"] = IncludeHandicaps
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options

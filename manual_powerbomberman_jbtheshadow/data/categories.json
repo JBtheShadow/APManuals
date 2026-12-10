@@ -1,3 +1,6 @@
 {
-    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json"
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+
+    "Online": { "yaml_option": ["include_online"] },
+    "Detrimental": { "yaml_option": ["include_detrimental"] }
 }

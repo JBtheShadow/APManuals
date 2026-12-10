@@ -42,7 +42,17 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-    pass
+    if (not world.options.wide_arena.value and
+        not world.options.survival_battle.value and
+        not world.options.reversi_battle.value and
+        not world.options.dodge_battle.value and
+        not world.options.hyper_battle.value and
+        not world.options.king_battle.value and
+        not world.options.battle_royale.value
+    ):
+        logging.info(f"Power Bomberman, player {player}: At least one game mode must be included.")
+        logging.info(f"Power Bomberman, player {player}: Including Survival Battle to ensure enough locations exist.")
+        world.options.survival_battle.value = True
 
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     """

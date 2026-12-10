@@ -2,8 +2,17 @@
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
   "game": "PowerBomberman",
   "creator": "JBtheShadow",
-  "filler_item_name": ["Free Character of Your Choice"],
-  "starting_items": [],
+  "filler_item_name": ["Coins"],
+  "starting_items": [
+    { "item_categories": ["Game Modes"], "random": 1 },
+    { "item_categories": ["Battle Stages - Survival Battle"], "random": 1, "if_previous_item": ["Survival Battle"] },
+    { "item_categories": ["Battle Stages - Reversi Battle"], "random": 1, "if_previous_item": ["Reversi Battle"] },
+    { "item_categories": ["Battle Stages - Dodge Battle"], "random": 1, "if_previous_item": ["Dodge Battle"] },
+    { "item_categories": ["Battle Stages - Hyper Battle"], "random": 1, "if_previous_item": ["Hyper Battle"] },
+    { "item_categories": ["Battle Stages - King Battle"], "random": 1, "if_previous_item": ["King Battle"] },
+    { "item_categories": ["Battle Stages - Battle Royale"], "random": 1, "if_previous_item": ["Battle Royale"] },
+    { "item_categories": ["Battle Stages - Wide Arena"], "random": 1, "if_previous_item": ["Wide Arena"] }
+  ],
   "death_link": false,
   "starting_index": 1,
   "unused_goals_are_locations": false
