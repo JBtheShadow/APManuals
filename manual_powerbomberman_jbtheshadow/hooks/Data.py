@@ -33,14 +33,23 @@ stage_columns = [
     { "header": "SV", "suffix": "", "mode": "Battle Royale" },
     { "header": "WV", "suffix": "", "mode": "Wide Arena" },
 ]
+# stage_counts = {
+#     "Survival Battle": { "stages": 66, "variations": 587, "free": 521 },
+#     "Reversi Battle": { "stages": 27, "variations": 238, "free": 211 },
+#     "Dodge Battle": { "stages": 37, "variations": 180, "free": 143 },
+#     "Hyper Battle": { "stages": 29, "variations": 62, "free": 33 },
+#     "King Battle": { "stages": 19, "variations": 39, "free": 20 },
+#     "Battle Royale": { "stages": 66, "variations": 587, "free": 521 },
+#     "Wide Arena": { "stages": 15, "variations": 65, "free": 50 }
+# }
 stage_counts = {
-    "Survival Battle": { "stages": 66, "variations": 587, "free": 521 },
-    "Reversi Battle": { "stages": 27, "variations": 238, "free": 211 },
-    "Dodge Battle": { "stages": 37, "variations": 180, "free": 143 },
-    "Hyper Battle": { "stages": 29, "variations": 62, "free": 33 },
-    "King Battle": { "stages": 19, "variations": 39, "free": 20 },
-    "Battle Royale": { "stages": 66, "variations": 587, "free": 521 },
-    "Wide Arena": { "stages": 15, "variations": 65, "free": 50 }
+    "Survival Battle": { "stages": 0, "variations": 0, "free": 0 },
+    "Reversi Battle": { "stages": 0, "variations": 0, "free": 0 },
+    "Dodge Battle": { "stages": 0, "variations": 0, "free": 0 },
+    "Hyper Battle": { "stages": 0, "variations": 0, "free": 0 },
+    "King Battle": { "stages": 0, "variations": 0, "free": 0 },
+    "Battle Royale": { "stages": 0, "variations": 0, "free": 0 },
+    "Wide Arena": { "stages": 0, "variations": 0, "free": 0 }
 }
 handicap_counts = {
     "useful": 16,
@@ -69,23 +78,49 @@ def after_load_item_file(item_table: list) -> list:
         if row["SS"] or row["SC"] or row["SB"] or row["SN"] or row["SV"]:
             item["category"].append("Battle Stages - Survival Battle")
             item["category"].append("Battle Stages - Battle Royale")
+            stage_counts["Survival Battle"]["stages"] += 1
+            stage_counts["Survival Battle"]["variations"] += (
+                int(row["SS"] or "0") + int(row["SC"] or "0") + int(row["SB"] or "0") + int(row["SN"] or "0") + int(row["SV"] or "0")
+            )
 
         if row["RS"] or row["RC"] or row["RB"] or row["RN"] or row["RV"]:
             item["category"].append("Battle Stages - Reversi Battle")
+            stage_counts["Reversi Battle"]["stages"] += 1
+            stage_counts["Reversi Battle"]["variations"] += (
+                int(row["RS"] or "0") + int(row["RC"] or "0") + int(row["RB"] or "0") + int(row["RN"] or "0") + int(row["RV"] or "0")
+            )
 
         if row["DS"] or row["DC"] or row["DB"] or row["DN"] or row["DV"]:
             item["category"].append("Battle Stages - Dodge Battle")
+            stage_counts["Dodge Battle"]["stages"] += 1
+            stage_counts["Dodge Battle"]["variations"] += (
+                int(row["DS"] or "0") + int(row["DC"] or "0") + int(row["DB"] or "0") + int(row["DN"] or "0") + int(row["DV"] or "0")
+            )
 
         if row["HS"] or row["HC"] or row["HB"] or row["HN"] or row["HV"]:
             item["category"].append("Battle Stages - Hyper Battle")
+            stage_counts["Hyper Battle"]["stages"] += 1
+            stage_counts["Hyper Battle"]["variations"] += (
+                int(row["HS"] or "0") + int(row["HC"] or "0") + int(row["HB"] or "0") + int(row["HN"] or "0") + int(row["HV"] or "0")
+            )
 
         if row["KS"] or row["KC"] or row["KB"] or row["KN"] or row["KV"]:
             item["category"].append("Battle Stages - King Battle")
+            stage_counts["King Battle"]["stages"] += 1
+            stage_counts["King Battle"]["variations"] += (
+                int(row["KS"] or "0") + int(row["KC"] or "0") + int(row["KB"] or "0") + int(row["KN"] or "0") + int(row["KV"] or "0")
+            )
 
         if row["WV"]:
             item["category"].append("Battle Stages - Wide Arena")
+            stage_counts["Wide Arena"]["stages"] += 1
+            stage_counts["Wide Arena"]["variations"] += int(row["WV"] or "0")
         
         item_table.append(item)
+
+    stage_counts["Battle Royale"] = stage_counts["Survival Battle"]
+    for mode in stage_counts.keys():
+        stage_counts[mode]["free"] = stage_counts[mode]["variations"] - stage_counts[mode]["stages"]
     #endregion Stage Items
 
     #region Bomber Items
@@ -129,7 +164,8 @@ def after_load_location_file(location_table: list) -> list:
                         "Battle Stages",
                         f"Battle Stages - {mode}",
                         f"Battle Stages - {stage_name}"
-                    ]
+                    ],
+                    "requires": f"|{mode}| AND |{stage_name}|"
                 })
     #endregion
     return location_table

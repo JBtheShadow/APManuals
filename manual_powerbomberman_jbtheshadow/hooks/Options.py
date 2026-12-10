@@ -43,6 +43,7 @@ class IncludeDetrimental(Toggle):
 class IncludeHandicaps(DefaultOnToggle):
     """Includes useful handicaps to make matches easier at the start. 
     For Louie or collectible handicaps you can only use the ones you've unlocked from their respective categories."""
+    display_name = "Include Handicaps"
 
 class StartingBombers(NamedRange):
     """Sets how many bombers to receive at the start of the run."""
@@ -73,24 +74,31 @@ class TotalBombers(NamedRange):
     default = special_range_names["some"]
 
 class WideArena(Toggle):
+    """15 stages, 65 stage variations total."""
     display_name = "Include Wide Arena Matches"
 
 class SurvivalBattle(DefaultOnToggle):
+    """66 stages, 587 stage variations total."""
     display_name = "Include Survival Battle Matches"
 
 class ReversiBattle(Toggle):
+    """27 stages, 238 stage variations total."""
     display_name = "Include Reversi Battle Matches"
 
 class DodgeBattle(Toggle):
+    """37 stages, 180 stage variations total."""
     display_name = "Include Dodge Battle Matches"
 
 class HyperBattle(Toggle):
+    """29 stages, 62 stage variations total."""
     display_name = "Include Hyper Battle Matches"
 
 class KingBattle(Toggle):
+    """19 stages, 39 stage variations total."""
     display_name = "Include King Battle Matches"
 
 class BattleRoyale(Toggle):
+    """66 stages, 587 stage variations total, same as survival battle."""
     display_name = "Include Battle Royale Matches"
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them

@@ -2,5 +2,12 @@
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
 
     "Online": { "yaml_option": ["include_online"] },
-    "Detrimental": { "yaml_option": ["include_detrimental"] }
+    "Detrimental": { "yaml_option": ["include_detrimental"] },
+    "Battle Stages - Wide Arena": { "hidden": true },
+    "Battle Stages - Survival Battle": { "hidden": true },
+    "Battle Stages - Reversi Battle": { "hidden": true },
+    "Battle Stages - Dodge Battle": { "hidden": true },
+    "Battle Stages - Hyper Battle": { "hidden": true },
+    "Battle Stages - King Battle": { "hidden": true },
+    "Battle Stages - Battle Royale": { "hidden": true }
 }
