@@ -1,3 +1,27 @@
 {
-    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json"
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+
+    "Classic 01-05": { "connects_to": ["Classic 06-10"] },
+    "Classic 06-10": { "connects_to": ["Classic 11-15"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:1|" },
+    "Classic 11-15": { "connects_to": ["Classic 16-20"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:2|" },
+    "Classic 16-20": { "connects_to": ["Classic 21-25"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:3|" },
+    "Classic 21-25": { "connects_to": ["Classic 26-30"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:4|" },
+    "Classic 26-30": { "connects_to": ["Classic 31-35"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:5|" },
+    "Classic 31-35": { "connects_to": ["Classic 36-39"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:6|" },
+    "Classic 36-39": { "connects_to": ["Classic 40-44"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:7|" },
+    "Classic 40-44": { "connects_to": ["Classic 45-49"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:8|" },
+    "Classic 45-49": { "connects_to": ["Classic 50"], "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:9|" },
+    "Classic 50": { "requires": "{YamlDisabled(classic)} OR |Progressive Classic Stage:10|" },
+
+    "Turbo 01-05": { "connects_to": ["Turbo 06-10"] },
+    "Turbo 06-10": { "connects_to": ["Turbo 11-15"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:1|" },
+    "Turbo 11-15": { "connects_to": ["Turbo 16-20"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:2|" },
+    "Turbo 16-20": { "connects_to": ["Turbo 21-25"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:3|" },
+    "Turbo 21-25": { "connects_to": ["Turbo 26-30"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:4|" },
+    "Turbo 26-30": { "connects_to": ["Turbo 31-35"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:5|" },
+    "Turbo 31-35": { "connects_to": ["Turbo 36-39"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:6|" },
+    "Turbo 36-39": { "connects_to": ["Turbo 40-44"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:7|" },
+    "Turbo 40-44": { "connects_to": ["Turbo 45-49"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:8|" },
+    "Turbo 45-49": { "connects_to": ["Turbo 50"], "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:9|" },
+    "Turbo 50": { "requires": "{YamlDisabled(turbo)} OR |Progressive Turbo Stage:10|" }
 }

@@ -1,5 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions
+from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, OptionSet
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -32,89 +32,29 @@ class TotalCharactersToWinWith(Range):
     range_end = 50
     default = 50
 
-class IncludeOnline(Toggle):
-    """Includes the Invisibility and Blast Lens collectables only found in online matches."""
-    display_name = "Include Online-Only Items"
+class IncludeClassic(Toggle):
+    """Includes classic score mode items and locations."""
+    display_name = "Include Classic Score Mode"
 
-class IncludeDetrimental(Toggle):
-    """Includes the Bomb Down, Fire Down, Geta, Skull and Salt Bomb collectables."""
-    display_name = "Include Detrimental Items"
+class ClassicGoal(Toggle):
+    """Requires beating stage 50 of classic score mode as part of your goal."""
+    display_name = "Classic Score Mode Goal"
 
-class IncludeHandicaps(DefaultOnToggle):
-    """Includes useful handicaps to make matches easier at the start. 
-    For Louie or collectible handicaps you can only use the ones you've unlocked from their respective categories."""
-    display_name = "Include Handicaps"
+class IncludeTurbo(Toggle):
+    """Include turbo score more items and locations."""
+    display_name = "Include Turbo Score Mode"
 
-class StartingBombers(NamedRange):
-    """Sets how many bombers to receive at the start of the run."""
-    display_name = "Number of Starting Bombers"
-    range_start = 2
-    range_end = 12
-    special_range_names = {
-        "minimum": 2,
-        "default": 6,
-        "max_standard": 8,
-        "max_wide": 12
-    }
-    default = special_range_names["default"]
+class TurboGoal(Toggle):
+    """Requires beating stage 50 of turbo score mode as part of your goal."""
+    display_name = "Turbo Score Mode Goal"
 
-class TotalBombers(NamedRange):
-    """Sets how many bombers will be included in the multiworld, and in turn, how many bombers you need to goal."""
-    display_name = "Total Number of Bombers"
-    range_start = 15
-    range_end = 748
-    special_range_names = {
-        "minimum": 15,
-        "some": 30,
-        "several": 50,
-        "a lot": 100,
-        "too many": 300,
-        "all": 748
-    }
-    default = special_range_names["some"]
-
-class WideArena(Toggle):
-    """15 stages, 65 stage variations total."""
-    display_name = "Include Wide Arena Matches"
-
-class SurvivalBattle(DefaultOnToggle):
-    """66 stages, 587 stage variations total."""
-    display_name = "Include Survival Battle Matches"
-
-class ReversiBattle(Toggle):
-    """27 stages, 238 stage variations total."""
-    display_name = "Include Reversi Battle Matches"
-
-class DodgeBattle(Toggle):
-    """37 stages, 180 stage variations total."""
-    display_name = "Include Dodge Battle Matches"
-
-class HyperBattle(Toggle):
-    """29 stages, 62 stage variations total."""
-    display_name = "Include Hyper Battle Matches"
-
-class KingBattle(Toggle):
-    """19 stages, 39 stage variations total."""
-    display_name = "Include King Battle Matches"
-
-class BattleRoyale(Toggle):
-    """66 stages, 587 stage variations total, same as survival battle."""
-    display_name = "Include Battle Royale Matches"
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
-    options["wide_arena"] = WideArena
-    options["survival_battle"] = SurvivalBattle
-    options["reversi_battle"] = ReversiBattle
-    options["dodge_battle"] = DodgeBattle
-    options["hyper_battle"] = HyperBattle
-    options["king_battle"] = KingBattle
-    options["battle_royale"] = BattleRoyale
-    options["include_online"] = IncludeOnline
-    options["include_detrimental"] = IncludeDetrimental
-    options["include_handicaps"] = IncludeHandicaps
-    options["starting_bombers"] = StartingBombers
-    options["total_bombers"] = TotalBombers
+    options["classic"] = IncludeClassic
+    options["classic_goal"] = ClassicGoal
+    options["turbo"] = IncludeTurbo
+    options["turbo_goal"] = TurboGoal
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options
